@@ -164,10 +164,19 @@ const logoDomains = new Map(Object.entries({
 let organisationLogos = {};
 function brand(role) {
   const image=organisationLogos[role.organisation];
-  return image
-    ? `<span class="brand-art"><img src="${esc(image)}" alt="${esc(role.organisation)}" width="40" height="40"></span>`
+  const repoOwner=/^[a-z0-9][a-z0-9-]{0,38}\/[a-z0-9_.-]+$/i.test(role.organisation) ? role.organisation.split('/')[0] : '';
+  const src=image || (repoOwner ? 'https://github.com/'+encodeURIComponent(repoOwner)+'.png?size=96' : '');
+  return src
+    ? `<span class="brand-art"><img src="${esc(src)}" alt="${esc(role.organisation)}" width="40" height="40" loading="lazy" data-brand-image></span>`
     : `<span class="brand-art"><strong>${esc(role.organisation)}</strong></span>`;
 }
+document.addEventListener('error',event=>{
+  const image=event.target;
+  if(image instanceof HTMLImageElement && image.hasAttribute('data-brand-image')) {
+    image.parentElement.innerHTML=icon('code',28);
+    image.parentElement.setAttribute('aria-label',image.alt);
+  }
+},true);
 function assignmentCard(role) {
   return `<article class="card assignment" data-id="${esc(role.id)}">
     <div class="assignment-banner">${brand(role)}<span class="mode-label">${esc(role.modality||'Remote')}</span></div>
