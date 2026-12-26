@@ -10,8 +10,8 @@
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg?v=2">
   <link rel="preload" href="assets/sans-700.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/students.webp" as="image">
-  <link rel="stylesheet" href="style.css?v=footer-1">
-  <script type="module" src="app.js?v=independent-1"></script>
+  <link rel="stylesheet" href="style.css?v=compact-1">
+  <script type="module" src="app.js?v=compact-1"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -20,7 +20,6 @@
       <a class="brand" href="#explore" aria-label="Free Pak Volunteer home"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Free Pak <b>Volunteer</b></span></a>
       <nav aria-label="Main navigation">
         <a href="#explore" aria-current="page"><i data-icon="compass"></i>Explore</a>
-        <a href="#tracker"><i data-icon="folder"></i>My applications</a>
         <a href="#learn"><i data-icon="book"></i>Resources</a>
       </nav>
       <a class="saved-link" href="#saved"><i data-icon="bookmark"></i>Saved <span id="savedCount">0</span></a>
@@ -71,6 +70,8 @@
         <button id="more" class="outline wider" hidden>Load more</button>
       </div>
     </section>
+
+    <section id="detail" class="subpage" hidden aria-label="Opportunity details"><div id="detailContent"></div></section>
 
     <section id="saved" class="subpage" hidden aria-labelledby="savedHeading">
       <div class="page-heading">
@@ -126,7 +127,6 @@
       <nav class="footer-links" aria-label="Footer navigation">
         <a href="#explore">Explore opportunities</a>
         <a href="#learn">Student resources</a>
-        <a href="#tracker">My applications</a>
       </nav>
     </div>
     <div class="footer-bottom">
