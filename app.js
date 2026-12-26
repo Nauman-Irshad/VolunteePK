@@ -84,7 +84,7 @@ function navigate() {
     if(el.hash==='#'+page) el.setAttribute('aria-current','page');
     else el.removeAttribute('aria-current');
   });
-  document.title=({explore:'Remote volunteering',saved:'Saved opportunities',tracker:'My applications',learn:'Student resources'})[page]+' | GlobalSkill Bridge';
+  document.title=({explore:'Remote volunteering',saved:'Saved opportunities',tracker:'My applications',learn:'Student resources'})[page]+' | Free Pak Volunteer';
   if(page!=='learn') stopTimer();
   if(page==='tracker') renderTracker();
   if(page==='saved') renderSaved();
@@ -374,7 +374,7 @@ function backupDialog() {
       const blob=await storage.backupFile();
       const url=URL.createObjectURL(blob);
       const a=document.createElement('a');
-      a.download='GlobalSkill-Bridge-'+new Date().toISOString().slice(0,10)+'.json';
+      a.download='Free-Pak-Volunteer-'+new Date().toISOString().slice(0,10)+'.json';
       a.href=url;
       document.body.append(a);
       a.click();
@@ -384,7 +384,7 @@ function backupDialog() {
   };
   $('restore').onclick=()=>{$('backupFile').value='';$('backupFile').click();};
   $('clearData').onclick=()=>confirmAction('Delete your data?',
-    'All applications, notes and bookmarks for GlobalSkill Bridge will be removed from this browser. You can only recover them from a backup.',
+    'All applications, notes and bookmarks for Free Pak Volunteer will be removed from this browser. You can only recover them from a backup.',
     'Delete my data',()=>commit(storage.clearLists(),'Applications and bookmarks removed'));
 }
 $('backupFile').onchange=async event=>{
@@ -412,7 +412,7 @@ $('backupFile').onchange=async event=>{
       else btn.disabled=false;
     };
   } catch {
-    statusMessage('Invalid backup. Choose a GlobalSkill Bridge JSON file. No entries were changed.');
+    statusMessage('Invalid backup. Choose a Free Pak Volunteer JSON file. No entries were changed.');
   }
 };
 
