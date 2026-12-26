@@ -178,11 +178,16 @@ function assignmentCard(role) {
 }
 function renderCards() {
   const query=$('query').value;
-  const rows=catalogue.filter(item=>
-    (!$('hostSelect')?.value || !$('hostSelect').dataset.applied || item.organisation===$('hostSelect').dataset.applied) &&
-    (field==='All'||item.area===field) &&
-    Object.entries(filters).every(([key,value])=>!value||item[key]===value) && matches(item,query)
-  );
+  const seen=new Set();
+  const rows=catalogue.filter(item=>{
+    if (($('hostSelect')?.value && $('hostSelect').dataset.applied && item.organisation!==$('hostSelect').dataset.applied) ||
+        (field!=='All' && item.area!==field) ||
+        !Object.entries(filters).every(([key,value])=>!value||item[key]===value) || !matches(item,query)) return false;
+    const key=item.url.split(/[?#]/)[0].split('/').filter(Boolean).join('/').toLowerCase();
+    if(seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
   const sort=$('sort').value;
   if(sort!=='rank') rows.sort((a,b)=>a[sort].localeCompare(b[sort],'en'));
   const numActive=Object.values(filters).filter(Boolean).length;
@@ -191,9 +196,19 @@ function renderCards() {
   $('filters').classList.toggle('active',Boolean(numActive));
   $('reset').hidden=!query&&!numActive&&field==='All';
   $('resultCount').textContent=rows.length===1?'1 opportunity':rows.length+' opportunities';
-  $('cards').innerHTML=rows.length?rows.map(assignmentCard).join(''):
-    (catalogue.length ? none('search','No matching opportunities','Try a broader search or remove a filter.','reset','Clear search'):
-      none('globe','Directory unavailable','Check your connection and try again.','reload','Reload directory'));
+  const order=['Technology','Data & AI','Networking','Research','Health & science','Engineering','Education','Environment','Business','Languages','Design'];
+  const groups=new Map();
+  for(const row of rows) {
+    if(!groups.has(row.area)) groups.set(row.area,[]);
+    groups.get(row.area).push(row);
+  }
+  const preview=field==='All'&&!query&&!numActive&&!$('hostSelect')?.dataset.applied;
+  const areas=[...groups.keys()].sort((a,b)=>(order.indexOf(a)<0?999:order.indexOf(a))-(order.indexOf(b)<0?999:order.indexOf(b)));
+  $('cards').innerHTML=rows.length?areas.map(area=>{
+    const group=groups.get(area), shown=preview?group.slice(0,20):group;
+    const label=area==='Technology'?'IT Volunteer':area;
+    return `<div class="domain-heading"><h3>${esc(label)} <span>${group.length}</span></h3>${shown.length<group.length?`<button class="text-button" data-action="domain" data-domain="${esc(area)}">View all ${group.length}</button>`:''}</div>`+shown.map(assignmentCard).join('');
+  }).join(''):(catalogue.length?none('search','No matching opportunities','Try a broader search or remove a filter.','reset','Clear search'):none('globe','Directory unavailable','Check your connection and try again.','reload','Reload directory'));
   for (const el of $('areas').children) el.setAttribute('aria-pressed',String(el.dataset.area===field));
 }
 function resetFilters() {
@@ -504,6 +519,7 @@ function bind() {
       case 'edit':editor(findApp(id));break;
       case 'remove':confirmAction('Delete this application?','This will remove “'+findApp(id).title+'” and its notes from your tracker.','Delete application',()=>commit(storage.deleteApplication(id),'Application removed'));break;
       case 'show-all':clearTrackerFilter();break;
+      case 'domain':resetFilters();field=btn.dataset.domain;$('areaSelect').value=field;renderCards();$('results').scrollIntoView({block:'start'});break;
       case 'reset':resetFilters();break;
       case 'backup':backupDialog();break;
       case 'about':about();break;
