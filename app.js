@@ -163,8 +163,8 @@ const logoDomains = new Map(Object.entries({
 }));
 function brand(role) {
   const domain=logoDomains.get(role.organisation);
-  if(!domain) return symbol(role);
-  return `<span class="brand-art"><img src="https://www.google.com/s2/favicons?domain=${domain}&amp;sz=128" data-host="${domain}" alt="" referrerpolicy="no-referrer" width="56" height="56">${symbol(role)}</span>`;
+  if(!domain) return `<span class="brand-art">${esc(role.organisation.slice(0,2).toUpperCase())}</span>`;
+  return `<span class="brand-art"><img src="https://www.google.com/s2/favicons?domain=${domain}&amp;sz=128" data-host="${domain}" alt="" referrerpolicy="no-referrer" width="56" height="56"></span>`;
 }
 document.addEventListener('error', event=>{
   const image=event.target;
@@ -172,7 +172,11 @@ document.addEventListener('error', event=>{
   if(image.dataset.host){
     image.src='https://icons.duckduckgo.com/ip3/'+image.dataset.host+'.ico';
     delete image.dataset.host;
-  } else image.remove();
+  } else {
+    const fallback=document.createElement("span");
+    fallback.textContent="Logo unavailable";
+    image.replaceWith(fallback);
+  }
 },true);
 function assignmentCard(role) {
   return `<article class="card assignment" data-id="${esc(role.id)}">
