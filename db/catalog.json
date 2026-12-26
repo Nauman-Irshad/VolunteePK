@@ -1,5 +1,5 @@
 {
-  "version": "compact-2026-12-26",
+  "version": "volunteer-100-2026-12-26",
   "opportunities": [
     {
       "rank": 1,
@@ -414,6 +414,1546 @@
         "Testing"
       ],
       "rank": 23
+    },
+    {
+      "rank": 24,
+      "id": "oss-23-7168",
+      "title": "Contribute: DOC: Add \"Examples\" to docstrings",
+      "organisation": "scipy/scipy",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in scipy/scipy.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/scipy/scipy/issues/7168",
+      "keywords": "open source volunteer unpaid GitHub contribution scipy/scipy",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 25,
+      "id": "oss-24-41326",
+      "title": "Contribute: [es] Sincronizar Web/API/Element/transitionend_event",
+      "organisation": "mdn/translated-content",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in mdn/translated-content.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/mdn/translated-content/issues/41326",
+      "keywords": "open source volunteer unpaid GitHub contribution mdn/translated-content",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 26,
+      "id": "oss-25-158968",
+      "title": "Contribute: foreach_map enhancements",
+      "organisation": "pytorch/pytorch",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in pytorch/pytorch.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/pytorch/pytorch/issues/158968",
+      "keywords": "open source volunteer unpaid GitHub contribution pytorch/pytorch",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 27,
+      "id": "oss-26-12178",
+      "title": "Contribute: Output font size not changing for code cells",
+      "organisation": "jupyterlab/jupyterlab",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in jupyterlab/jupyterlab.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/jupyterlab/jupyterlab/issues/12178",
+      "keywords": "open source volunteer unpaid GitHub contribution jupyterlab/jupyterlab",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 28,
+      "id": "oss-27-79263",
+      "title": "Contribute: Document using Unity Ontology tools from Airflow agents with DatabricksUnityMCPToolset",
+      "organisation": "apache/airflow",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in apache/airflow.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/apache/airflow/issues/79263",
+      "keywords": "open source volunteer unpaid GitHub contribution apache/airflow",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 29,
+      "id": "oss-28-5208",
+      "title": "Contribute: clarify the requested fields during the signup process",
+      "organisation": "hotosm/tasking-manager",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in hotosm/tasking-manager.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/hotosm/tasking-manager/issues/5208",
+      "keywords": "open source volunteer unpaid GitHub contribution hotosm/tasking-manager",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 30,
+      "id": "oss-29-23161",
+      "title": "Contribute: misc nits",
+      "organisation": "sympy/sympy",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in sympy/sympy.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/sympy/sympy/issues/23161",
+      "keywords": "open source volunteer unpaid GitHub contribution sympy/sympy",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 31,
+      "id": "oss-30-3278",
+      "title": "Contribute: Replacing black with ruff in CI/CD precommit hook",
+      "organisation": "nltk/nltk",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in nltk/nltk.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/nltk/nltk/issues/3278",
+      "keywords": "open source volunteer unpaid GitHub contribution nltk/nltk",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 32,
+      "id": "oss-31-88599",
+      "title": "Contribute: Iframe: Provide a context-specific title for each iframe",
+      "organisation": "WordPress/gutenberg",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in WordPress/gutenberg.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/WordPress/gutenberg/issues/88599",
+      "keywords": "open source volunteer unpaid GitHub contribution WordPress/gutenberg",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 33,
+      "id": "oss-32-4478",
+      "title": "Contribute: Expose a mechanism for hooking into platform-specific App lifecycle events",
+      "organisation": "beeware/toga",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in beeware/toga.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/beeware/toga/issues/4478",
+      "keywords": "open source volunteer unpaid GitHub contribution beeware/toga",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 34,
+      "id": "oss-33-853",
+      "title": "Contribute: SDK Alignment of Workflow Examples",
+      "organisation": "dapr/python-sdk",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in dapr/python-sdk.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/dapr/python-sdk/issues/853",
+      "keywords": "open source volunteer unpaid GitHub contribution dapr/python-sdk",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 35,
+      "id": "oss-34-13850",
+      "title": "Contribute: Remove docs wikilinks to pages that only exist in openlibrary-kb",
+      "organisation": "internetarchive/openlibrary",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in internetarchive/openlibrary.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/internetarchive/openlibrary/issues/13850",
+      "keywords": "open source volunteer unpaid GitHub contribution internetarchive/openlibrary",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 36,
+      "id": "oss-35-26842",
+      "title": "Contribute: [Feature Request]: Migrate acceptance tests for translation-submitter from Puppeteer to Playwright",
+      "organisation": "oppia/oppia",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in oppia/oppia.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/oppia/oppia/issues/26842",
+      "keywords": "open source volunteer unpaid GitHub contribution oppia/oppia",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 37,
+      "id": "oss-36-4036",
+      "title": "Contribute: Use of '*' in API queries to get all results .",
+      "organisation": "publiclab/plots2",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in publiclab/plots2.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/publiclab/plots2/issues/4036",
+      "keywords": "open source volunteer unpaid GitHub contribution publiclab/plots2",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 38,
+      "id": "oss-37-299",
+      "title": "Contribute: fix(restore): a boot disk with \"rescue-disk\" in its name cannot be restored",
+      "organisation": "GoogleCloudPlatform/gce-rescue",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in GoogleCloudPlatform/gce-rescue.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/GoogleCloudPlatform/gce-rescue/issues/299",
+      "keywords": "open source volunteer unpaid GitHub contribution GoogleCloudPlatform/gce-rescue",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 39,
+      "id": "oss-38-293",
+      "title": "Contribute: Fix Python type hints so that ty passes",
+      "organisation": "internetarchive/openlibrary-bots",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in internetarchive/openlibrary-bots.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/internetarchive/openlibrary-bots/issues/293",
+      "keywords": "open source volunteer unpaid GitHub contribution internetarchive/openlibrary-bots",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 40,
+      "id": "oss-39-178",
+      "title": "Contribute: create tutorial examples for documentation",
+      "organisation": "unionai-oss/pandera",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in unionai-oss/pandera.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/unionai-oss/pandera/issues/178",
+      "keywords": "open source volunteer unpaid GitHub contribution unionai-oss/pandera",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 41,
+      "id": "oss-40-76277",
+      "title": "Contribute: Confirgurable default branch prefixes/names",
+      "organisation": "PostHog/posthog",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in PostHog/posthog.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/PostHog/posthog/issues/76277",
+      "keywords": "open source volunteer unpaid GitHub contribution PostHog/posthog",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 42,
+      "id": "oss-41-4226",
+      "title": "Contribute: [CI/Test] Add Fish Speech TTS e2e test (no e2e coverage in any pipeline tier)",
+      "organisation": "vllm-project/vllm-omni",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in vllm-project/vllm-omni.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/vllm-project/vllm-omni/issues/4226",
+      "keywords": "open source volunteer unpaid GitHub contribution vllm-project/vllm-omni",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 43,
+      "id": "oss-42-4368",
+      "title": "Contribute: DOC: signal: add FIR filter examples",
+      "organisation": "scipy/scipy",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in scipy/scipy.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/scipy/scipy/issues/4368",
+      "keywords": "open source volunteer unpaid GitHub contribution scipy/scipy",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 44,
+      "id": "oss-43-41209",
+      "title": "Contribute: fr: SubtleCrypto.digest(): documenter DataView et la forme objet de algorithm",
+      "organisation": "mdn/translated-content",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in mdn/translated-content.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/mdn/translated-content/issues/41209",
+      "keywords": "open source volunteer unpaid GitHub contribution mdn/translated-content",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 45,
+      "id": "oss-44-153669",
+      "title": "Contribute: Make tlparse able to show a summary of distinct graph breaks",
+      "organisation": "pytorch/pytorch",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in pytorch/pytorch.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/pytorch/pytorch/issues/153669",
+      "keywords": "open source volunteer unpaid GitHub contribution pytorch/pytorch",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 46,
+      "id": "oss-45-8457",
+      "title": "Contribute: Feature suggestion: visually distinguish (color) cells with a tag",
+      "organisation": "jupyterlab/jupyterlab",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in jupyterlab/jupyterlab.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/jupyterlab/jupyterlab/issues/8457",
+      "keywords": "open source volunteer unpaid GitHub contribution jupyterlab/jupyterlab",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 47,
+      "id": "oss-46-78572",
+      "title": "Contribute: Databricks: add an operator that repairs a failed DatabricksWorkflowTaskGroup run",
+      "organisation": "apache/airflow",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in apache/airflow.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/apache/airflow/issues/78572",
+      "keywords": "open source volunteer unpaid GitHub contribution apache/airflow",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 48,
+      "id": "oss-47-13520",
+      "title": "Contribute: To see issues good to start with, click \"Easy to Fix\" 🡪",
+      "organisation": "sympy/sympy",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in sympy/sympy.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/sympy/sympy/issues/13520",
+      "keywords": "open source volunteer unpaid GitHub contribution sympy/sympy",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 49,
+      "id": "oss-48-2858",
+      "title": "Contribute: Manually wrap output lines in HOWTO files",
+      "organisation": "nltk/nltk",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in nltk/nltk.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/nltk/nltk/issues/2858",
+      "keywords": "open source volunteer unpaid GitHub contribution nltk/nltk",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 50,
+      "id": "oss-49-64440",
+      "title": "Contribute: BlockMover: Align tooltip with others element spacing wise",
+      "organisation": "WordPress/gutenberg",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in WordPress/gutenberg.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/WordPress/gutenberg/issues/64440",
+      "keywords": "open source volunteer unpaid GitHub contribution WordPress/gutenberg",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 51,
+      "id": "oss-50-2805",
+      "title": "Contribute: Add API to control spell checkers and other platform-provided text input assistants",
+      "organisation": "beeware/toga",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in beeware/toga.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/beeware/toga/issues/2805",
+      "keywords": "open source volunteer unpaid GitHub contribution beeware/toga",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 52,
+      "id": "oss-51-836",
+      "title": "Contribute: style: clarify workflow activity retry fields/defaults",
+      "organisation": "dapr/python-sdk",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in dapr/python-sdk.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/dapr/python-sdk/issues/836",
+      "keywords": "open source volunteer unpaid GitHub contribution dapr/python-sdk",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 53,
+      "id": "oss-52-13847",
+      "title": "Contribute: Restore the deleted tag-system pages into docs/tags/ (#13835)",
+      "organisation": "internetarchive/openlibrary",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in internetarchive/openlibrary.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/internetarchive/openlibrary/issues/13847",
+      "keywords": "open source volunteer unpaid GitHub contribution internetarchive/openlibrary",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 54,
+      "id": "oss-53-26839",
+      "title": "Contribute: [Feature Request]: Migrate acceptance tests for super-admin from Puppeteer to Playwright",
+      "organisation": "oppia/oppia",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in oppia/oppia.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/oppia/oppia/issues/26839",
+      "keywords": "open source volunteer unpaid GitHub contribution oppia/oppia",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 55,
+      "id": "oss-54-289",
+      "title": "Contribute: diagnose: say that no action is needed when the only finding is an earlier-boot memory kill",
+      "organisation": "GoogleCloudPlatform/gce-rescue",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in GoogleCloudPlatform/gce-rescue.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/GoogleCloudPlatform/gce-rescue/issues/289",
+      "keywords": "open source volunteer unpaid GitHub contribution GoogleCloudPlatform/gce-rescue",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 56,
+      "id": "oss-55-4193",
+      "title": "Contribute: [RFC]: Add JoyAI-Echo (LTX-2.3-derived multi-shot T2V+Audio)",
+      "organisation": "vllm-project/vllm-omni",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in vllm-project/vllm-omni.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/vllm-project/vllm-omni/issues/4193",
+      "keywords": "open source volunteer unpaid GitHub contribution vllm-project/vllm-omni",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 57,
+      "id": "oss-56-3432",
+      "title": "Contribute: Test coverage for scipy.signals.windows needs improvement",
+      "organisation": "scipy/scipy",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in scipy/scipy.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/scipy/scipy/issues/3432",
+      "keywords": "open source volunteer unpaid GitHub contribution scipy/scipy",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 58,
+      "id": "oss-57-41093",
+      "title": "Contribute: fr: Lien mort et faute de typo",
+      "organisation": "mdn/translated-content",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in mdn/translated-content.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/mdn/translated-content/issues/41093",
+      "keywords": "open source volunteer unpaid GitHub contribution mdn/translated-content",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 59,
+      "id": "oss-58-153410",
+      "title": "Contribute: [Feature request] `torch.export` .save/.load could support `safetensors` and/or `weights_only=True`",
+      "organisation": "pytorch/pytorch",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in pytorch/pytorch.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/pytorch/pytorch/issues/153410",
+      "keywords": "open source volunteer unpaid GitHub contribution pytorch/pytorch",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 60,
+      "id": "oss-59-7702",
+      "title": "Contribute: multi-key shortcuts with different modifiers in each don't work",
+      "organisation": "jupyterlab/jupyterlab",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in jupyterlab/jupyterlab.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/jupyterlab/jupyterlab/issues/7702",
+      "keywords": "open source volunteer unpaid GitHub contribution jupyterlab/jupyterlab",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 61,
+      "id": "oss-60-76711",
+      "title": "Contribute: PowerBI - wait for current refresh finish",
+      "organisation": "apache/airflow",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in apache/airflow.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/apache/airflow/issues/76711",
+      "keywords": "open source volunteer unpaid GitHub contribution apache/airflow",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 62,
+      "id": "oss-61-2270",
+      "title": "Contribute: Hypernyms related functions in Wordnets can be unified",
+      "organisation": "nltk/nltk",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in nltk/nltk.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/nltk/nltk/issues/2270",
+      "keywords": "open source volunteer unpaid GitHub contribution nltk/nltk",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 63,
+      "id": "oss-62-64104",
+      "title": "Contribute: Patterns from the pattern directory do not show if placed in a template",
+      "organisation": "WordPress/gutenberg",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in WordPress/gutenberg.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/WordPress/gutenberg/issues/64104",
+      "keywords": "open source volunteer unpaid GitHub contribution WordPress/gutenberg",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 64,
+      "id": "oss-63-13648",
+      "title": "Contribute: Restrict field, What work is this an edition of? to super librarians and admins.",
+      "organisation": "internetarchive/openlibrary",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in internetarchive/openlibrary.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/internetarchive/openlibrary/issues/13648",
+      "keywords": "open source volunteer unpaid GitHub contribution internetarchive/openlibrary",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 65,
+      "id": "oss-64-26838",
+      "title": "Contribute: [Feature Request]: Migrate acceptance tests for site-moderator from Puppeteer to Playwright",
+      "organisation": "oppia/oppia",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in oppia/oppia.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/oppia/oppia/issues/26838",
+      "keywords": "open source volunteer unpaid GitHub contribution oppia/oppia",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 66,
+      "id": "oss-65-3188",
+      "title": "Contribute: [Performance] Qwen-Image双卡配置下单张图片生成时间未优化 - TP2/DP2/PP2性能问题",
+      "organisation": "vllm-project/vllm-omni",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in vllm-project/vllm-omni.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/vllm-project/vllm-omni/issues/3188",
+      "keywords": "open source volunteer unpaid GitHub contribution vllm-project/vllm-omni",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 67,
+      "id": "oss-66-40706",
+      "title": "Contribute: 图片缺失",
+      "organisation": "mdn/translated-content",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in mdn/translated-content.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/mdn/translated-content/issues/40706",
+      "keywords": "open source volunteer unpaid GitHub contribution mdn/translated-content",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 68,
+      "id": "oss-67-135859",
+      "title": "Contribute: bmm, topk, cholesky, linalg.norm, max with out variants set causing recompilations in torch.compile",
+      "organisation": "pytorch/pytorch",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in pytorch/pytorch.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/pytorch/pytorch/issues/135859",
+      "keywords": "open source volunteer unpaid GitHub contribution pytorch/pytorch",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 69,
+      "id": "oss-68-7569",
+      "title": "Contribute: markdown fontsize config not having any affect in notebook",
+      "organisation": "jupyterlab/jupyterlab",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in jupyterlab/jupyterlab.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/jupyterlab/jupyterlab/issues/7569",
+      "keywords": "open source volunteer unpaid GitHub contribution jupyterlab/jupyterlab",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 70,
+      "id": "oss-69-76325",
+      "title": "Contribute: KubernetesJobOperator (deferrable): `get_logs=True` writes no pod logs when the Job fails",
+      "organisation": "apache/airflow",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in apache/airflow.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/apache/airflow/issues/76325",
+      "keywords": "open source volunteer unpaid GitHub contribution apache/airflow",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 71,
+      "id": "oss-70-2097",
+      "title": "Contribute: How to stabilize NaiveBayesClassifier outputs?",
+      "organisation": "nltk/nltk",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in nltk/nltk.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/nltk/nltk/issues/2097",
+      "keywords": "open source volunteer unpaid GitHub contribution nltk/nltk",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 72,
+      "id": "oss-71-53555",
+      "title": "Contribute: Since 6.3, the display ratio of images is broken when the size of the Image Block is specified.",
+      "organisation": "WordPress/gutenberg",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in WordPress/gutenberg.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/WordPress/gutenberg/issues/53555",
+      "keywords": "open source volunteer unpaid GitHub contribution WordPress/gutenberg",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 73,
+      "id": "oss-72-10701",
+      "title": "Contribute: Auto-select language if the typed input exactly matches a valid option",
+      "organisation": "internetarchive/openlibrary",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in internetarchive/openlibrary.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/internetarchive/openlibrary/issues/10701",
+      "keywords": "open source volunteer unpaid GitHub contribution internetarchive/openlibrary",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 74,
+      "id": "oss-73-26837",
+      "title": "Contribute: [Feature Request]: Migrate acceptance tests for release-coordinator from Puppeteer to Playwright",
+      "organisation": "oppia/oppia",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in oppia/oppia.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/oppia/oppia/issues/26837",
+      "keywords": "open source volunteer unpaid GitHub contribution oppia/oppia",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 75,
+      "id": "oss-74-34957",
+      "title": "Contribute: fr: Chantier ouvert à la participation | Section SVG - Les attributs",
+      "organisation": "mdn/translated-content",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in mdn/translated-content.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/mdn/translated-content/issues/34957",
+      "keywords": "open source volunteer unpaid GitHub contribution mdn/translated-content",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 76,
+      "id": "oss-75-135011",
+      "title": "Contribute: dynamo (re)compilation issues: shape (1,1), nn.Parameter, mark_dynamic",
+      "organisation": "pytorch/pytorch",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in pytorch/pytorch.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/pytorch/pytorch/issues/135011",
+      "keywords": "open source volunteer unpaid GitHub contribution pytorch/pytorch",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 77,
+      "id": "oss-76-6443",
+      "title": "Contribute: Add \"directory\" field to the package.json repository field",
+      "organisation": "jupyterlab/jupyterlab",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in jupyterlab/jupyterlab.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/jupyterlab/jupyterlab/issues/6443",
+      "keywords": "open source volunteer unpaid GitHub contribution jupyterlab/jupyterlab",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 78,
+      "id": "oss-77-74590",
+      "title": "Contribute: Snowflake: forward workload_identity_impersonation_path to the connector",
+      "organisation": "apache/airflow",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in apache/airflow.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/apache/airflow/issues/74590",
+      "keywords": "open source volunteer unpaid GitHub contribution apache/airflow",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 79,
+      "id": "oss-78-1962",
+      "title": "Contribute: Better CONLLCorpusReader",
+      "organisation": "nltk/nltk",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in nltk/nltk.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/nltk/nltk/issues/1962",
+      "keywords": "open source volunteer unpaid GitHub contribution nltk/nltk",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 80,
+      "id": "oss-79-52585",
+      "title": "Contribute: Cover Block: Allow Video backgrounds to be 'Fixed'",
+      "organisation": "WordPress/gutenberg",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in WordPress/gutenberg.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/WordPress/gutenberg/issues/52585",
+      "keywords": "open source volunteer unpaid GitHub contribution WordPress/gutenberg",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 81,
+      "id": "oss-80-10606",
+      "title": "Contribute: Viewing one of my lists does not show the list title",
+      "organisation": "internetarchive/openlibrary",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in internetarchive/openlibrary.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/internetarchive/openlibrary/issues/10606",
+      "keywords": "open source volunteer unpaid GitHub contribution internetarchive/openlibrary",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 82,
+      "id": "oss-81-26833",
+      "title": "Contribute: [Feature Request]: Migrate acceptance tests for logged-out-user from Puppeteer to Playwright",
+      "organisation": "oppia/oppia",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in oppia/oppia.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/oppia/oppia/issues/26833",
+      "keywords": "open source volunteer unpaid GitHub contribution oppia/oppia",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 83,
+      "id": "oss-82-34956",
+      "title": "Contribute: fr: Chantier ouvert à la participation | Section SVG - Les éléments",
+      "organisation": "mdn/translated-content",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in mdn/translated-content.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/mdn/translated-content/issues/34956",
+      "keywords": "open source volunteer unpaid GitHub contribution mdn/translated-content",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 84,
+      "id": "oss-83-121587",
+      "title": "Contribute: Add clearer docs for `torch.distributed.<OP>` vs. `torch.distributed.nn.<OP>",
+      "organisation": "pytorch/pytorch",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in pytorch/pytorch.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/pytorch/pytorch/issues/121587",
+      "keywords": "open source volunteer unpaid GitHub contribution pytorch/pytorch",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 85,
+      "id": "oss-84-4919",
+      "title": "Contribute: Question: How to have extensions \"inherit\" styling from the current JupyterLab theme?",
+      "organisation": "jupyterlab/jupyterlab",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in jupyterlab/jupyterlab.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/jupyterlab/jupyterlab/issues/4919",
+      "keywords": "open source volunteer unpaid GitHub contribution jupyterlab/jupyterlab",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 86,
+      "id": "oss-85-72592",
+      "title": "Contribute: Support Managed Knowledge Bases in BedrockCreateKnowledgeBaseOperator",
+      "organisation": "apache/airflow",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in apache/airflow.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/apache/airflow/issues/72592",
+      "keywords": "open source volunteer unpaid GitHub contribution apache/airflow",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 87,
+      "id": "oss-86-1851",
+      "title": "Contribute: Missing corpus reader for PIL",
+      "organisation": "nltk/nltk",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in nltk/nltk.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/nltk/nltk/issues/1851",
+      "keywords": "open source volunteer unpaid GitHub contribution nltk/nltk",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 88,
+      "id": "oss-87-32651",
+      "title": "Contribute: The category set in Default Post Category is not selected in the display when posting a new post.",
+      "organisation": "WordPress/gutenberg",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in WordPress/gutenberg.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/WordPress/gutenberg/issues/32651",
+      "keywords": "open source volunteer unpaid GitHub contribution WordPress/gutenberg",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 89,
+      "id": "oss-88-6548",
+      "title": "Contribute: Author Stats: Bars too small when there is only one bar",
+      "organisation": "internetarchive/openlibrary",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in internetarchive/openlibrary.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/internetarchive/openlibrary/issues/6548",
+      "keywords": "open source volunteer unpaid GitHub contribution internetarchive/openlibrary",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 90,
+      "id": "oss-89-26820",
+      "title": "Contribute: [Feature Request]: Migrate acceptance tests for curriculum-admin from Puppeteer to Playwright",
+      "organisation": "oppia/oppia",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in oppia/oppia.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/oppia/oppia/issues/26820",
+      "keywords": "open source volunteer unpaid GitHub contribution oppia/oppia",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 91,
+      "id": "oss-90-26873",
+      "title": "Contribute: 誤植の報告",
+      "organisation": "mdn/translated-content",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in mdn/translated-content.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/mdn/translated-content/issues/26873",
+      "keywords": "open source volunteer unpaid GitHub contribution mdn/translated-content",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 92,
+      "id": "oss-91-119856",
+      "title": "Contribute: Timeout for process termination upon receiving sigterm should be a user configurable parameter",
+      "organisation": "pytorch/pytorch",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in pytorch/pytorch.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/pytorch/pytorch/issues/119856",
+      "keywords": "open source volunteer unpaid GitHub contribution pytorch/pytorch",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 93,
+      "id": "oss-92-4700",
+      "title": "Contribute: Suppress notebook output and show output in connected console?",
+      "organisation": "jupyterlab/jupyterlab",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in jupyterlab/jupyterlab.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/jupyterlab/jupyterlab/issues/4700",
+      "keywords": "open source volunteer unpaid GitHub contribution jupyterlab/jupyterlab",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 94,
+      "id": "oss-93-71948",
+      "title": "Contribute: Add Real-World DAG Debugging Strategies to Airflow Docs",
+      "organisation": "apache/airflow",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in apache/airflow.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/apache/airflow/issues/71948",
+      "keywords": "open source volunteer unpaid GitHub contribution apache/airflow",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 95,
+      "id": "oss-94-1384",
+      "title": "Contribute: Japanese Corpus readers do not return properly formatted (word, tag) tuples",
+      "organisation": "nltk/nltk",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in nltk/nltk.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/nltk/nltk/issues/1384",
+      "keywords": "open source volunteer unpaid GitHub contribution nltk/nltk",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 96,
+      "id": "oss-95-28957",
+      "title": "Contribute: Migrated button markup causing rendering problems",
+      "organisation": "WordPress/gutenberg",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in WordPress/gutenberg.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/WordPress/gutenberg/issues/28957",
+      "keywords": "open source volunteer unpaid GitHub contribution WordPress/gutenberg",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 97,
+      "id": "oss-96-5443",
+      "title": "Contribute: external links without protocol broken for works",
+      "organisation": "internetarchive/openlibrary",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in internetarchive/openlibrary.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/internetarchive/openlibrary/issues/5443",
+      "keywords": "open source volunteer unpaid GitHub contribution internetarchive/openlibrary",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 98,
+      "id": "oss-97-26746",
+      "title": "Contribute: [Feature Request]: Migrate acceptance tests for exploration-editor from Puppeteer to Playwright",
+      "organisation": "oppia/oppia",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in oppia/oppia.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/oppia/oppia/issues/26746",
+      "keywords": "open source volunteer unpaid GitHub contribution oppia/oppia",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 99,
+      "id": "oss-98-18757",
+      "title": "Contribute: 軽微な修正の提案",
+      "organisation": "mdn/translated-content",
+      "area": "Education",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in mdn/translated-content.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/mdn/translated-content/issues/18757",
+      "keywords": "open source volunteer unpaid GitHub contribution mdn/translated-content",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
+    },
+    {
+      "rank": 100,
+      "id": "oss-99-114403",
+      "title": "Contribute: refactor TracingContext to take a more limited subset of ViewAndMutationMeta",
+      "organisation": "pytorch/pytorch",
+      "area": "Technology",
+      "kind": "Project",
+      "modality": "Remote",
+      "location": "Online",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Volunteer contribution to an open-source issue in pytorch/pytorch.",
+      "firstStep": "Read the issue and repository contribution guide. Check whether the issue is still open and coordinate with maintainers before starting. No payment is offered by this listing.",
+      "url": "https://github.com/pytorch/pytorch/issues/114403",
+      "keywords": "open source volunteer unpaid GitHub contribution pytorch/pytorch",
+      "skills": [
+        "GitHub",
+        "Open source"
+      ]
     }
   ]
 }
