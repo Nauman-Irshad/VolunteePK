@@ -46,6 +46,10 @@ export const fields = {
   'Networking': ['globe','blue'], 'Engineering': ['chip','orange'], 'Environment': ['leaf','mint'], 'Research': ['chart','violet'],
   'Languages': ['translate','rose'], 'Business': ['briefcase','sky'], 'Design': ['pen','violet']
 };
+// Additional fields are available in the field selector even when no listings exist.
+for (const name of ["Artificial Intelligence","Computer Science","Cybersecurity","Software Development","Data Science","Information Technology","Medicine","Medical AI","Pharmacy","Biotechnology","Bioinformatics","Biology","Nursing","Public Health","Psychology","Electrical Engineering","Mechanical Engineering","Civil Engineering","Aerospace","Chemical Engineering","Biomedical Engineering","Agriculture","Environmental Science","Water Science","Energy","Physics","Chemistry","Mathematics","Geography","Finance","Economics","Marketing","Human Resources","Law","Politics","International Relations","Sociology","Humanities","Journalism","Media","Graphic Design","UI/UX Design","Architecture","Arts","Social Work","Humanitarian Aid","Nonprofit Management","Criminology","Sports","Hospitality","Logistics","Library Science","Food Science","Animal Science","Space Science","Communications","Accessibility","Urban Development","Social Impact"]) {
+  if (!fields[name]) fields[name]=['chart','blue'];
+}
 const emblems = {
   hot: ['map','orange'], ted: ['translate','rose'], sklearn:['code','blue'],
   mozilla:['mic','sky'], galaxy:['star','violet'], nature:['leaf','mint'],
