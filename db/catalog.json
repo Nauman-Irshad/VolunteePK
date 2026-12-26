@@ -1,5 +1,5 @@
 {
-  "version": "7ec43f6e1e56c731",
+  "version": "compact-2026-12-26",
   "opportunities": [
     {
       "rank": 1,
@@ -360,6 +360,60 @@
         "Open source",
         "Coding"
       ]
+    },
+    {
+      "id": "phwo-mentoring",
+      "title": "Online Student Mentor",
+      "organisation": "Pakistan Health and Welfare Organisation",
+      "area": "Education",
+      "kind": "Programme",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Share your experience with a student or trainee through online mentoring sessions.",
+      "firstStep": "Visit the volunteer page and review the online mentoring option. Contact the organization about eligibility and current availability.",
+      "url": "https://phwo.org/volunteer/",
+      "keywords": "mentoring teaching students Pakistan health",
+      "skills": [
+        "Mentoring",
+        "Education"
+      ],
+      "rank": 21
+    },
+    {
+      "id": "gpen-volunteer",
+      "title": "Education and Research Volunteer",
+      "organisation": "Global Peace Education Network",
+      "area": "Education",
+      "kind": "Programme",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Explore remote volunteering in education, research, outreach and technology.",
+      "firstStep": "Review the volunteer page and contact the team about a role matching your skills. Confirm availability and requirements.",
+      "url": "https://www.globalpeaceeducation.com/get-involved/volunteer",
+      "keywords": "education research remote outreach technology",
+      "skills": [
+        "Research",
+        "Education"
+      ],
+      "rank": 22
+    },
+    {
+      "id": "zooniverse-beta",
+      "title": "Citizen Science Beta Tester",
+      "organisation": "Zooniverse",
+      "area": "Data & AI",
+      "kind": "Programme",
+      "level": "Some experience",
+      "time": "Flexible",
+      "summary": "Help research teams test citizen science projects and provide feedback on classification tasks.",
+      "firstStep": "Read the volunteer guide and look for beta testing opportunities. Previous project participation is helpful.",
+      "url": "https://www.zooniverse.org/get-involved/volunteer",
+      "keywords": "science research testing data classification",
+      "skills": [
+        "Research",
+        "Testing"
+      ],
+      "rank": 23
     }
   ]
 }
