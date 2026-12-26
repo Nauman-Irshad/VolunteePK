@@ -244,6 +244,24 @@ function filterDialog() {
 function details(role) {
   if(role) location.hash='opportunity/'+encodeURIComponent(role.id);
 }
+const activityExamples={
+  'Data & AI':['Review and prepare relevant data.','Contribute analysis or model experiments where requested.','Document results for the project team.'],
+  'Technology':['Read the project contribution guidelines.','Work on a suitable technical task with maintainers.','Test and document changes before submitting them.'],
+  'Education':['Review the project guidance and learning materials.','Contribute to the assigned educational or archival work.','Check your contribution before submitting it.'],
+  'Health & science':['Read the project instructions and quality criteria.','Complete the assigned research or classification task.','Submit work for review using the host process.'],
+  'Languages':['Review the language and formatting guidelines.','Translate or proofread the selected material.','Check accuracy before submitting.'],
+  'Networking':['Review the organization’s community information.','Ask which volunteer activities are available.'],
+  'Research':['Discuss the research scope with the host.','Contribute relevant research or documentation if accepted.'],
+  'Engineering':['Review the project requirements.','Contribute technical work if the host approves.']
+};
+const smithsonianDetail={
+  eligibility:['Anyone interested can begin transcribing. An account is not required to transcribe.','Sign in to review completed transcripts, track work and bookmark projects.'],
+  duties:['Choose a collection and read its project-specific instructions.','Transcribe handwritten text and preserve the original wording.','Save partial work so others can continue, or submit a completed page for review.','Review other transcripts for accuracy when signed in.'],
+  requirements:['Careful reading and attention to detail.','Ability to use a web browser and follow transcription guidelines.'],
+  steps:['Read the Smithsonian How to Begin guide.','Choose a project and open an unfinished page.','Save or submit your transcription.'],
+  links:[['How to begin','https://transcription.si.edu/instructions/begin'],['Transcription guide','https://transcription.si.edu/instructions/transcribe'],['Volunteer FAQ','https://transcription.si.edu/faqs']]
+};
+function detailList(items){return '<ul>'+items.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';}
 function renderDetail() {
   let id='';
   try {id=decodeURIComponent(location.hash.slice('#opportunity/'.length));} catch {}
@@ -252,6 +270,9 @@ function renderDetail() {
     $('detailContent').innerHTML='<p>Opportunity unavailable.</p><a href="#explore">Back to opportunities</a>';
     return;
   }
+  const detail=role.id==='smithsonian'?smithsonianDetail:null;
+  const eligibility=detail?.eligibility||['Listed experience level: '+role.level+'.','Location: '+(role.location||'Online')+'. Confirm age, residency and other eligibility rules with the host.'];
+  const duties=detail?.duties||activityExamples[role.area]||['Review the host’s instructions.','Discuss suitable tasks with the host before starting.'];
   $('detailContent').innerHTML=`<a class="plain" href="#roles">← Back to opportunities</a>
     <div class="detail-hero">${brand(role)}<div><p class="assignment-org">${esc(role.organisation)}</p>
     <h1>${esc(role.title)}</h1><span class="mode-label static">${esc(role.modality||'Remote')}</span></div></div>
@@ -263,7 +284,11 @@ function renderDetail() {
       <div><strong>Area of expertise</strong><p>${esc(role.area)}</p></div>
     </div>
     <section class="detail-section"><h2>About the opportunity</h2><p>${esc(role.summary)}</p>${tags(role)}</section>
-    <section class="detail-section"><h2>Requirements and next steps</h2><p>${esc(role.firstStep)}</p></section>
+    <section class="detail-section"><h2>Eligibility</h2>${detailList(eligibility)}</section>
+    <section class="detail-section"><h2>${detail?'Responsibilities':'Possible activities'}</h2>${detailList(duties)}</section>
+    <section class="detail-section"><h2>Skills and requirements</h2>${detailList(detail?.requirements||[...role.skills,'Confirm any additional requirements with the host.'])}</section>
+    <section class="detail-section"><h2>How to get started</h2>${detail?detailList(detail.steps):'<p>'+esc(role.firstStep)+'</p>'}</section>
+    ${detail?'<section class="detail-section"><h2>Official guidance</h2>'+detail.links.map(([label,url])=>link(url,label)).join(' · ')+'</section>':''}
     <p class="note inset">Check eligibility and availability with the host. Free Pak Volunteer does not collect application fees.</p>
     <div class="dialog-footer">${link(role.url,'Visit host website','primary')}</div>`;
 }
