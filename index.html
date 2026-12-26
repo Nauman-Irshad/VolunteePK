@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Find remote volunteering projects for students in Pakistan. Explore by skill, save opportunities and track your applications for free.">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'; connect-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'; connect-src 'self'; img-src 'self' data: https://www.google.com https://*.gstatic.com https://icons.duckduckgo.com; font-src 'self'; style-src 'self'; script-src 'self'">
   <title>GlobalSkill Bridge | Remote volunteering for students</title>
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
   <link rel="preload" href="assets/sans-700.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/students.webp" as="image">
-  <link rel="stylesheet" href="style.css">
-  <script type="module" src="app.js"></script>
+  <link rel="stylesheet" href="style.css?v=logos">
+  <script type="module" src="app.js?v=logos"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -51,7 +51,7 @@
         <div id="areas" class="chip-scroll" role="group" aria-label="Filter by field" hidden></div>
         <div class="listing-meta">
           <p id="resultCount" class="sr-only" aria-live="polite">Loading opportunities…</p>
-          <button class="text-button" id="reset" hidden>Clear filters</button>
+          <button class="text-button" id="reset" hidden>Clear search</button>
           <label class="sort-label">Sort by
             <select aria-label="Sort opportunities" id="sort">
               <option value="rank">Featured</option><option value="title">Role A–Z</option><option value="organisation">Organisation A–Z</option>
