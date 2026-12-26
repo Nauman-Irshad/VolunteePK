@@ -7,7 +7,7 @@ const pages = ['explore','saved','tracker','learn'];
 const emptyFilters = {level:'', time:'', kind:''};
 let filters = {...emptyFilters};
 let catalogue = [], applications = [], bookmarks = [];
-let field = 'All', limit = 9, noticeTimeout, countdown;
+let field = 'All', limit = 10, noticeTimeout, countdown;
 const channel = typeof BroadcastChannel === 'function' ? new BroadcastChannel('gsb-personal-v1') : null;
 
 // Every interpolated record or input is plain text, including imported backups.
@@ -138,6 +138,14 @@ function matches(item,query) {
   const searchable=normalise([item.title,item.organisation,item.summary,item.keywords,item.skills?.join(' '),item.area,item.kind,item.notes,item.time,'remote'].join(' '));
   return normalise(query).split(' ').every(term=>term.length<=2?searchable.split(' ').includes(term):searchable.includes(term));
 }
+function assignmentCard(role) {
+  return `<article class="card assignment" data-id="${esc(role.id)}">
+    <div class="assignment-banner"><div class="org-mark">${symbol(role)}<strong>${esc(role.organisation)}</strong></div><span class="remote-label">Remote</span></div>
+    <div class="assignment-body"><h3><button data-action="details" title="${esc(role.title)}">${esc(role.title)}</button></h3>
+    <p class="assignment-org">${esc(role.organisation)}</p>
+    <div class="assignment-facts"><span>${icon('globe',14)} Online</span><span>${icon('clock',14)} ${esc(role.time)}</span><span>${icon('tag',14)} ${esc(role.kind)}</span></div>
+    <div class="assignment-bottom"><span>${esc(role.area)}</span>${bookmarkButton(role)}</div></div></article>`;
+}
 function renderCards() {
   const query=$('query').value;
   const rows=catalogue.filter(item=>
@@ -152,7 +160,7 @@ function renderCards() {
   $('filters').classList.toggle('active',Boolean(numActive));
   $('reset').hidden=!query&&!numActive&&field==='All';
   $('resultCount').textContent=rows.length===1?'1 opportunity':rows.length+' opportunities';
-  $('cards').innerHTML=rows.length?rows.slice(0,limit).map(card).join(''):
+  $('cards').innerHTML=rows.length?rows.slice(0,limit).map(assignmentCard).join(''):
     (catalogue.length ? none('search','No matching opportunities','Try a broader search or remove a filter.','reset','Clear filters'):
       none('globe','Directory unavailable','Check your connection and try again.','reload','Reload directory'));
   $('more').hidden=rows.length<=limit;
@@ -162,7 +170,7 @@ function resetFilters() {
   $('query').value='';
   filters={...emptyFilters};
   field='All';
-  limit=9;
+  limit=10;
   $('areas').scrollLeft=0;
   renderCards();
 }
@@ -180,7 +188,7 @@ function filterDialog() {
   $('filterForm').onsubmit=event=>{
     event.preventDefault();
     filters=Object.fromEntries(new FormData(event.currentTarget));
-    limit=9;
+    limit=10;
     renderCards();
     modal.close();
   };
@@ -434,11 +442,11 @@ function bind() {
     const button=event.target.closest('button');
     if(!button)return;
     field=button.dataset.area;
-    limit=9;
+    limit=10;
     renderCards();
     button.scrollIntoView({inline:'nearest',block:'nearest'});
   };
-  $('query').oninput=()=>{limit=9;renderCards();};
+  $('query').oninput=()=>{limit=10;renderCards();};
   const short=matchMedia('(max-width:940px)');
   const searchHint=()=>{$('query').placeholder=short.matches?'Role or skill':'Search by role, skill or organisation';};
   short.addEventListener('change',searchHint);
@@ -450,11 +458,18 @@ function bind() {
     $('results').scrollIntoView({block:'start'});
   };
   $('sort').onchange=renderCards;
+  for (const [id,list] of [['gridView',false],['listView',true]]) {
+    $(id).onclick=()=>{
+      $('cards').classList.toggle('list-view',list);
+      $('gridView').setAttribute('aria-pressed',String(!list));
+      $('listView').setAttribute('aria-pressed',String(list));
+    };
+  }
   $('filters').onclick=filterDialog;
   $('reset').onclick=resetFilters;
   $('more').onclick=()=>{
     const first=limit;
-    limit+=9;renderCards();
+    limit+=10;renderCards();
     $('cards').children[first]?.querySelector('h3 button')?.focus({preventScroll:true});
   };
   $('add').onclick=()=>editor();
