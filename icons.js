@@ -43,6 +43,7 @@ export function icon(name, size=18) {
 export const fields = {
   'All': ['grid','mint'], 'Data & AI': ['chart','violet'], 'Technology': ['code','blue'],
   'Education': ['cap','orange'], 'Health & science': ['health','mint'],
+  'Networking': ['globe','blue'], 'Engineering': ['chip','orange'], 'Environment': ['leaf','mint'], 'Research': ['chart','violet'],
   'Languages': ['translate','rose'], 'Business': ['briefcase','sky'], 'Design': ['pen','violet']
 };
 const emblems = {
