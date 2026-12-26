@@ -582,21 +582,4 @@ fetch('./db/logos.json').then(r=>r.ok?r.json():{}).then(data=>{
   if(catalogue.length) {renderCards();if(currentPage()==='detail') renderDetail();}
 }).catch(()=>{});
 
-const adSettings={publisher:'',slot:''};
-if(/^ca-pub-\d{16}$/.test(adSettings.publisher) && /^\d+$/.test(adSettings.slot)) {
-  const space=$('adSpace');
-  const ad=document.createElement('ins');
-  ad.className='adsbygoogle ad-unit';
-  ad.dataset.adClient=adSettings.publisher;
-  ad.dataset.adSlot=adSettings.slot;
-  ad.dataset.adFormat='auto';
-  ad.dataset.fullWidthResponsive='true';
-  space.replaceChildren(ad);
-  const script=document.createElement('script');
-  script.async=true;
-  script.crossOrigin='anonymous';
-  script.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+adSettings.publisher;
-  script.onload=()=>{try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch{}};
-  document.head.append(script);
-}
 init();
