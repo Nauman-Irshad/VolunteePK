@@ -1,4 +1,4 @@
-# Voluntee.pk
+# VolunteePK
 
 [Explore the directory](https://nauman-irshad.github.io/Free-Pak-Volunteer/) · [My applications](https://nauman-irshad.github.io/Free-Pak-Volunteer/#tracker)
 
