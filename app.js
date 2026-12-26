@@ -177,6 +177,7 @@ function assignmentCard(role) {
 function renderCards() {
   const query=$('query').value;
   const rows=catalogue.filter(item=>
+    (!$('hostSelect')?.value || !$('hostSelect').dataset.applied || item.organisation===$('hostSelect').dataset.applied) &&
     (field==='All'||item.area===field) &&
     Object.entries(filters).every(([key,value])=>!value||item[key]===value) && matches(item,query)
   );
@@ -198,6 +199,8 @@ function resetFilters() {
   $('query').value='';
   filters={...emptyFilters};
   field='All';
+  if($('hostSelect')) { $('hostSelect').value=''; $('hostSelect').dataset.applied=''; }
+  if($('areaSelect')) $('areaSelect').value='All';
   limit=10;
   $('areas').scrollLeft=0;
   renderCards();
@@ -493,6 +496,16 @@ function bind() {
       $('listView').setAttribute('aria-pressed',String(list));
     };
   }
+  const areaSelect=$('areaSelect'), hostSelect=$('hostSelect');
+  for(const area of Object.keys(fields).filter(x=>x!=='All')) areaSelect.add(new Option(area,area));
+  for(const org of [...new Set(catalogue.map(x=>x.organisation))].sort()) hostSelect.add(new Option(org,org));
+  let host='';
+  $('applySidebar').onclick=()=>{
+    field=areaSelect.value; host=hostSelect.value; hostSelect.dataset.applied=host; limit=10; renderCards();
+  };
+  $('sidebarReset').onclick=()=>{
+    host=''; hostSelect.dataset.applied=''; hostSelect.value=''; areaSelect.value='All'; resetFilters();
+  };
   $('filters').onclick=filterDialog;
   $('reset').onclick=resetFilters;
   $('more').onclick=()=>{
