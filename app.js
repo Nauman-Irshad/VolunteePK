@@ -85,7 +85,7 @@ function navigate() {
     if(el.hash==='#'+page) el.setAttribute('aria-current','page');
     else el.removeAttribute('aria-current');
   });
-  document.title=({explore:'Remote volunteering',saved:'Saved opportunities',tracker:'My applications',learn:'Student resources',detail:'Opportunity details'})[page]+' | Voluntee.pk';
+  document.title=({explore:'Remote volunteering',saved:'Saved opportunities',tracker:'My applications',learn:'Student resources',detail:'Opportunity details'})[page]+' | VolunteePK';
   if(page==='detail') renderDetail();
   if(page==='tracker') renderTracker();
   if(page==='saved') renderSaved();
@@ -289,7 +289,7 @@ function renderDetail() {
     <section class="detail-section"><h2>Skills and requirements</h2>${detailList(detail?.requirements||[...role.skills,'Confirm any additional requirements with the host.'])}</section>
     <section class="detail-section"><h2>How to get started</h2>${detail?detailList(detail.steps):'<p>'+esc(role.firstStep)+'</p>'}</section>
     ${detail?'<section class="detail-section"><h2>Official guidance</h2>'+detail.links.map(([label,url])=>link(url,label)).join(' · ')+'</section>':''}
-    <p class="note inset">Check eligibility and availability with the host. Voluntee.pk does not collect application fees.</p>
+    <p class="note inset">Check eligibility and availability with the host. VolunteePK does not collect application fees.</p>
     <div class="dialog-footer">${link(role.url,'Visit host website','primary')}</div>`;
 }
 
@@ -432,7 +432,7 @@ function backupDialog() {
   };
   $('restore').onclick=()=>{$('backupFile').value='';$('backupFile').click();};
   $('clearData').onclick=()=>confirmAction('Delete your data?',
-    'All applications, notes and bookmarks for Voluntee.pk will be removed from this browser. You can only recover them from a backup.',
+    'All applications, notes and bookmarks for VolunteePK will be removed from this browser. You can only recover them from a backup.',
     'Delete my data',()=>commit(storage.clearLists(),'Applications and bookmarks removed'));
 }
 $('backupFile').onchange=async event=>{
@@ -460,7 +460,7 @@ $('backupFile').onchange=async event=>{
       else btn.disabled=false;
     };
   } catch {
-    statusMessage('Invalid backup. Choose a Voluntee.pk JSON file. No entries were changed.');
+    statusMessage('Invalid backup. Choose a VolunteePK JSON file. No entries were changed.');
   }
 };
 
