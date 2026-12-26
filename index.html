@@ -46,20 +46,21 @@
       <div id="results">
         <div class="section-head">
           <h2>Explore opportunities</h2>
-          <button class="outline" id="filters"><i data-icon="sliders"></i>Filters<span id="filterCount" hidden></span></button>
+          <button class="outline" id="filters" hidden><i data-icon="sliders"></i>Filters<span id="filterCount" hidden></span></button>
         </div>
-        <div id="areas" class="chip-scroll" role="group" aria-label="Filter by field"></div>
+        <div id="areas" class="chip-scroll" role="group" aria-label="Filter by field" hidden></div>
         <div class="listing-meta">
-          <p id="resultCount" aria-live="polite">Loading opportunities…</p>
+          <p id="resultCount" class="sr-only" aria-live="polite">Loading opportunities…</p>
           <button class="text-button" id="reset" hidden>Clear filters</button>
           <label class="sort-label">Sort by
             <select aria-label="Sort opportunities" id="sort">
               <option value="rank">Featured</option><option value="title">Role A–Z</option><option value="organisation">Organisation A–Z</option>
             </select>
           </label>
+          <div class="view-switch" role="group" aria-label="Listing layout"><button id="gridView" aria-label="Grid view" aria-pressed="true">▦</button><button id="listView" aria-label="List view" aria-pressed="false">☰</button></div>
         </div>
         <div id="cards" class="grid"></div>
-        <button id="more" class="outline wider" hidden>Show more <i data-icon="down"></i></button>
+        <button id="more" class="outline wider" hidden>Load more</button>
       </div>
     </section>
 
