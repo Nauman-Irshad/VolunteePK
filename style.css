@@ -341,3 +341,30 @@ dialog .card-info{margin:14px 0;gap:9px 15px}
 @container (max-width:295px){
   .card-foot .facts span:first-child{display:none}
 }
+
+/* Compact assignment directory */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#results .listing-meta{justify-content:flex-end;margin:12px 0 16px}
+.view-switch{display:flex;gap:4px}.view-switch button{font-size:22px;width:34px;height:34px;color:var(--muted)}.view-switch button[aria-pressed=true]{color:var(--ink);background:#e8f2ed}
+#cards{grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+#cards .assignment{padding:0;border-radius:8px;overflow:hidden;cursor:pointer;min-width:0}
+.assignment-banner{height:90px;border-bottom:1px solid var(--border);position:relative;display:flex;align-items:center;justify-content:center;padding:10px 10px 24px}
+.org-mark{display:flex;align-items:center;justify-content:center;gap:6px;color:#12658a;text-align:center;font-size:.79rem;line-height:1.2;overflow-wrap:anywhere}
+.org-mark .symbol{width:30px;height:30px;border-radius:6px}.org-mark .symbol svg{width:19px;height:19px}
+.remote-label{position:absolute;bottom:5px;right:9px;background:#78629c;color:white;font-size:.68rem;font-weight:700;padding:2px 8px;border-radius:5px}
+.assignment-body{padding:10px;flex:1;display:flex;flex-direction:column;min-width:0}
+#cards .assignment h3{font-size:.87rem;letter-spacing:0;line-height:1.35;min-height:2.7em}
+.assignment h3 button{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.assignment-org{font-size:.75rem;color:#39728a!important;overflow-wrap:anywhere;margin:4px 0 8px}
+.assignment-facts{display:grid;gap:5px;margin-bottom:7px}
+.assignment-facts span{display:flex;align-items:center;gap:5px;font-size:.73rem;color:var(--muted);overflow-wrap:anywhere}
+.assignment-bottom{display:flex;align-items:center;justify-content:space-between;gap:4px;margin-top:auto;color:var(--muted);font-size:.69rem}
+#cards .assignment .bookmark{position:static;width:30px;height:30px}
+#cards.list-view{grid-template-columns:1fr}
+#cards.list-view .assignment{flex-direction:row}
+#cards.list-view .assignment-banner{width:180px;height:auto;flex:none;border-bottom:0;border-right:1px solid var(--border)}
+#cards.list-view .assignment h3{min-height:0}
+#cards.list-view .assignment-facts{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:1100px){#cards:not(.list-view){grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:850px){#cards:not(.list-view){grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){#cards:not(.list-view){grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#cards.list-view .assignment-banner{width:105px}.org-mark{flex-direction:column}}
