@@ -172,10 +172,9 @@ function assignmentCard(role) {
   return `<article class="card assignment" data-id="${esc(role.id)}">
     <div class="assignment-banner">${brand(role)}<span class="mode-label">${esc(role.modality||'Remote')}</span></div>
     <div class="assignment-body"><h3><button data-action="details">${esc(role.title)}</button></h3>
-    <p class="assignment-org">${esc(role.organisation)}</p>
+    <p class="assignment-org">${esc(role.organisation)}</p>${role.id.startsWith('oss-')?'<p class="assignment-org">Open-source contribution · Unpaid</p>':''}
     <div class="compact-facts"><span>${icon('globe',13)} ${esc(role.location||'Online')}</span>
-    <span>${icon('clock',13)} ${esc(role.time)}</span>
-    <span class="deadline">${icon('clock',13)} ${esc(role.deadline||'Check host deadline')}</span></div></div></article>`;
+    <span>${icon('clock',13)} ${esc(role.time)}</span></div></div></article>`;
 }
 function renderCards() {
   const query=$('query').value;
@@ -192,10 +191,9 @@ function renderCards() {
   $('filters').classList.toggle('active',Boolean(numActive));
   $('reset').hidden=!query&&!numActive&&field==='All';
   $('resultCount').textContent=rows.length===1?'1 opportunity':rows.length+' opportunities';
-  $('cards').innerHTML=rows.length?rows.slice(0,limit).map(assignmentCard).join(''):
+  $('cards').innerHTML=rows.length?rows.map(assignmentCard).join(''):
     (catalogue.length ? none('search','No matching opportunities','Try a broader search or remove a filter.','reset','Clear search'):
       none('globe','Directory unavailable','Check your connection and try again.','reload','Reload directory'));
-  $('more').hidden=rows.length<=limit;
   for (const el of $('areas').children) el.setAttribute('aria-pressed',String(el.dataset.area===field));
 }
 function resetFilters() {
@@ -247,7 +245,6 @@ function renderDetail() {
       <div><strong>Duration</strong><p>${esc(role.time)}</p></div>
       <div><strong>Opportunity type</strong><p>${esc(role.kind)}</p></div>
       <div><strong>Experience</strong><p>${esc(role.level)}</p></div>
-      <div><strong>Application deadline</strong><p class="deadline">${esc(role.deadline||'Not provided by host')}</p></div>
       <div><strong>Area of expertise</strong><p>${esc(role.area)}</p></div>
     </div>
     <section class="detail-section"><h2>About the opportunity</h2><p>${esc(role.summary)}</p>${tags(role)}</section>
@@ -305,8 +302,7 @@ function record(row) {
     <div class="record-main">
       <div class="row-title">${symbol(project)}<div><h3>${heading}</h3>${row.organisation?`<p>${esc(row.organisation)}</p>`:''}</div></div>
       ${row.notes?`<p class="record-notes">${esc(row.notes)}</p>`:''}
-      ${row.due||row.url ? `<div class="short-line">
-      ${row.due?`<span>Due ${new Date(row.due+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}</span>`:''}
+      ${row.url ? `<div class="short-line">
       ${row.url?link(row.url,'Visit website'):''}</div>`:''}
     </div>
     <div class="row-actions">
@@ -337,7 +333,6 @@ function editor(app,project) {
       <label class="field">Organisation<input name="organisation" maxlength="140" value="${esc(item?.organisation)}" autocomplete="organization"></label>
       <div class="field-row">
         <label class="field">Status<select name="status">${choices(storage.statuses,app?.status||'Saved')}</select></label>
-        <label class="field">Deadline (optional)<input name="due" type="date" value="${esc(app?.due)}" max="9999-12-31"></label>
       </div>
       <label class="field">Website (optional)<input name="url" type="url" placeholder="https://" maxlength="2048" value="${esc(item?.url)}"></label>
       <label class="field">Notes (optional)<textarea name="notes" rows="3" maxlength="1500" placeholder="Next step, documents or follow-up">${esc(app?.notes)}</textarea></label>
@@ -357,9 +352,9 @@ function editor(app,project) {
     const save=form.querySelector('[type=submit]');
     save.disabled=true;
     try {
-      const row=storage.application({...values,id:rowId,updated:Date.now()});
+      const row=storage.application({...values,due:app?.due||'',id:rowId,updated:Date.now()});
       if(await commit(storage.saveApplication(row),app?'Changes saved':'Added to My applications')) clearTrackerFilter();
-    } catch {statusMessage('Check the date and details, then try again.');}
+    } catch {statusMessage('Check the details, then try again.');}
     finally { save.disabled=false; }
   };
 }
@@ -474,7 +469,7 @@ function compose() {
 function about() {
   openDialog('How it works',`
     <h3>Find a volunteer project</h3><p>Search by role or skill and check a project’s first step. A directory takes you to a list of assignments. Each organisation decides who can join.</p>
-    <h3>Apply with the host</h3><p>Use the official link to see current tasks, eligibility and deadlines. This independent directory is free. Availability, certificates and jobs are never guaranteed.</p>
+    <h3>Apply with the host</h3><p>Use the official link to see current tasks, eligibility and current availability. This independent directory is free. Availability, certificates and jobs are never guaranteed.</p>
     <h3>Track your progress</h3><p>Bookmark a project or track it in My applications. Your notes stay on this device. Use a backup to move them between browsers.</p>
     <div class="dialog-footer"><button class="primary" data-action="close">Got it</button></div>`);
 }
@@ -525,11 +520,6 @@ function bind() {
   };
   $('filters').onclick=filterDialog;
   $('reset').onclick=resetFilters;
-  $('more').onclick=()=>{
-    const first=limit;
-    limit+=10;renderCards();
-    $('cards').children[first]?.querySelector('h3 button')?.focus({preventScroll:true});
-  };
   $('add').onclick=()=>editor();
   $('appStatus').innerHTML=option('','All statuses','')+choices(storage.statuses);
   $('appStatus').onchange=renderTracker;
