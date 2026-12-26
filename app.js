@@ -3,7 +3,7 @@ import {icon,fields,symbol} from './icons.js';
 
 const $ = id => document.getElementById(id);
 const modal = $('modal');
-const pages = ['explore','saved','tracker','learn'];
+const pages = ['explore','saved','tracker','learn','detail'];
 const emptyFilters = {level:'', time:'', kind:''};
 let filters = {...emptyFilters};
 let catalogue = [], applications = [], bookmarks = [];
@@ -68,6 +68,7 @@ function none(glyph,title,text,action,label) {
 const isSaved = id => bookmarks.some(obj=>obj.id===id);
 const currentPage = () => {
   const name=location.hash.slice(1);
+  if(name.startsWith('opportunity/')) return 'detail';
   if(name==='roles') return 'explore';
   return pages.includes(name) ? name : 'explore';
 };
@@ -84,8 +85,9 @@ function navigate() {
     if(el.hash==='#'+page) el.setAttribute('aria-current','page');
     else el.removeAttribute('aria-current');
   });
-  document.title=({explore:'Remote volunteering',saved:'Saved opportunities',tracker:'My applications',learn:'Student resources'})[page]+' | Free Pak Volunteer';
+  document.title=({explore:'Remote volunteering',saved:'Saved opportunities',tracker:'My applications',learn:'Student resources',detail:'Opportunity details'})[page]+' | Free Pak Volunteer';
   if(page!=='learn') stopTimer();
+  if(page==='detail') renderDetail();
   if(page==='tracker') renderTracker();
   if(page==='saved') renderSaved();
   window.scrollTo(0,0);
@@ -168,10 +170,12 @@ function brand(role) {
 }
 function assignmentCard(role) {
   return `<article class="card assignment" data-id="${esc(role.id)}">
-    <div class="assignment-banner">${brand(role)}${bookmarkButton(role)}</div>
-    <div class="assignment-body"><p class="assignment-org">${esc(role.organisation)}</p>
-    <h3><button data-action="details">${esc(role.title)}</button></h3>
-    <span class="duration">${icon('clock',14)} ${esc(role.time)}</span></div></article>`;
+    <div class="assignment-banner">${brand(role)}<span class="mode-label">${esc(role.modality||'Remote')}</span></div>
+    <div class="assignment-body"><h3><button data-action="details">${esc(role.title)}</button></h3>
+    <p class="assignment-org">${esc(role.organisation)}</p>
+    <div class="compact-facts"><span>${icon('globe',13)} ${esc(role.location||'Online')}</span>
+    <span>${icon('clock',13)} ${esc(role.time)}</span>
+    <span class="deadline">${icon('clock',13)} ${esc(role.deadline||'Check host deadline')}</span></div></div></article>`;
 }
 function renderCards() {
   const query=$('query').value;
@@ -225,17 +229,31 @@ function filterDialog() {
 }
 
 function details(role) {
-  if(!role) return;
-  const app=findApp(projectKey(role.id));
-  openDialog(role.title,`<div class="row-title">${brand(role)}<span>${esc(role.organisation)}</span>${bookmarkButton(role)}</div>
-    <p>${esc(role.summary)}</p>${tags(role)}
-    <div class="card-info"><span>${icon('tag',16)}${esc(role.kind)}</span>${facts(role)}
-    <span>${icon('chart',16)}${esc(role.level)}</span></div>
-    <h3>How to get started</h3><p>${esc(role.firstStep)}</p>
-    <p class="note inset">Unpaid volunteering. Check eligibility and availability with the host. Tracking here does not submit an application.</p>
-    <div class="dialog-footer"><button class="outline" id="track">${icon('folder')}${app?'Edit application':'Track application'}</button>
-      ${link(role.url,role.kind==='Directory'?'Browse listings':'Visit project','primary')}</div>`);
-  $('track').onclick=()=>editor(app,role);
+  if(role) location.hash='opportunity/'+encodeURIComponent(role.id);
+}
+function renderDetail() {
+  let id='';
+  try {id=decodeURIComponent(location.hash.slice('#opportunity/'.length));} catch {}
+  const role=findProject(id);
+  if(!role) {
+    $('detailContent').innerHTML='<p>Opportunity unavailable.</p><a href="#explore">Back to opportunities</a>';
+    return;
+  }
+  $('detailContent').innerHTML=`<a class="plain" href="#roles">← Back to opportunities</a>
+    <div class="detail-hero">${brand(role)}<div><p class="assignment-org">${esc(role.organisation)}</p>
+    <h1>${esc(role.title)}</h1><span class="mode-label static">${esc(role.modality||'Remote')}</span></div></div>
+    <div class="detail-facts">
+      <div><strong>Work location</strong><p>${esc(role.location||'Online')}</p></div>
+      <div><strong>Duration</strong><p>${esc(role.time)}</p></div>
+      <div><strong>Opportunity type</strong><p>${esc(role.kind)}</p></div>
+      <div><strong>Experience</strong><p>${esc(role.level)}</p></div>
+      <div><strong>Application deadline</strong><p class="deadline">${esc(role.deadline||'Not provided by host')}</p></div>
+      <div><strong>Area of expertise</strong><p>${esc(role.area)}</p></div>
+    </div>
+    <section class="detail-section"><h2>About the opportunity</h2><p>${esc(role.summary)}</p>${tags(role)}</section>
+    <section class="detail-section"><h2>Requirements and next steps</h2><p>${esc(role.firstStep)}</p></section>
+    <p class="note inset">Check eligibility and availability with the host. Free Pak Volunteer does not collect application fees.</p>
+    <div class="dialog-footer">${link(role.url,'Visit host website','primary')}</div>`;
 }
 
 function repaint() {
