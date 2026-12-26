@@ -128,24 +128,6 @@
       ]
     },
     {
-      "rank": 8,
-      "id": "unv",
-      "title": "Online Volunteer Assignments",
-      "organisation": "United Nations Volunteers",
-      "area": "Business",
-      "kind": "Directory",
-      "level": "Varies",
-      "time": "Up to 20 h/week",
-      "summary": "Browse short assignments with UN teams, public institutions and civil society groups.",
-      "firstStep": "You must be at least 18. Register on the Unified Volunteering Platform and filter for online assignments. Check the skills, deadline and hours of each listing. Assignments last up to 12 weeks.",
-      "url": "https://www.unv.org/become-online-volunteer",
-      "keywords": "UN UNV humanitarian business BBA management writing communications outreach research programme",
-      "skills": [
-        "Outreach",
-        "Research"
-      ]
-    },
-    {
       "rank": 9,
       "id": "mozilla",
       "title": "Voice Data Reviewer",
