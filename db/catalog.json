@@ -1,5 +1,5 @@
 {
-  "version": "volunteer-100-2026-12-26",
+  "version": "community-fields-2026-12-26",
   "opportunities": [
     {
       "rank": 1,
@@ -1953,6 +1953,1602 @@
       "skills": [
         "GitHub",
         "Open source"
+      ]
+    },
+    {
+      "rank": 101,
+      "id": "community-101",
+      "title": "AFIX Volunteer Inquiry",
+      "organisation": "AFIX",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "AFIX supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://af-ix.org/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 102,
+      "id": "community-102",
+      "title": "INEX Volunteer Inquiry",
+      "organisation": "INEX",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "INEX supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://inex.ie/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 103,
+      "id": "community-103",
+      "title": "APNIC Foundation Volunteer Inquiry",
+      "organisation": "APNIC Foundation",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "APNIC Foundation supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://apnic.foundation/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 104,
+      "id": "community-104",
+      "title": "SingAREN Volunteer Inquiry",
+      "organisation": "SingAREN",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "SingAREN supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://singaren.net.sg/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 105,
+      "id": "community-105",
+      "title": "PKIX Volunteer Inquiry",
+      "organisation": "PKIX",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "PKIX supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://pkix.pk/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 106,
+      "id": "community-106",
+      "title": "BDIX Volunteer Inquiry",
+      "organisation": "BDIX",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "BDIX supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://bdix.net/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 107,
+      "id": "community-107",
+      "title": "AfPIF Volunteer Inquiry",
+      "organisation": "AfPIF",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "AfPIF supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://afpif.org/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 108,
+      "id": "community-108",
+      "title": "CaribNOG Volunteer Inquiry",
+      "organisation": "CaribNOG",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "CaribNOG supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://caribnog.org/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 109,
+      "id": "community-109",
+      "title": "DENOG Volunteer Inquiry",
+      "organisation": "DENOG",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "DENOG supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://denog.de/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 110,
+      "id": "community-110",
+      "title": "UKNOF Volunteer Inquiry",
+      "organisation": "UKNOF",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "UKNOF supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://uknof.org.uk/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 111,
+      "id": "community-111",
+      "title": "SharkFest Volunteer Inquiry",
+      "organisation": "SharkFest",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "SharkFest supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://wireshark.org/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 112,
+      "id": "community-112",
+      "title": "nxthdr Volunteer Inquiry",
+      "organisation": "nxthdr",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "nxthdr supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://nxthdr.dev/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 113,
+      "id": "community-113",
+      "title": "Network Repository Volunteer Inquiry",
+      "organisation": "Network Repository",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Network Repository supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://networkrepository.com/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 114,
+      "id": "community-114",
+      "title": "Ansible Volunteer Inquiry",
+      "organisation": "Ansible",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Ansible supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://ansible.com/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 115,
+      "id": "community-115",
+      "title": "Open vSwitch Volunteer Inquiry",
+      "organisation": "Open vSwitch",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Open vSwitch supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://openvswitch.org/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 116,
+      "id": "community-116",
+      "title": "Kubernetes Volunteer Inquiry",
+      "organisation": "Kubernetes",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Kubernetes supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://kubernetes.io/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 117,
+      "id": "community-117",
+      "title": "Checkmk Volunteer Inquiry",
+      "organisation": "Checkmk",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Checkmk supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://checkmk.com/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 118,
+      "id": "community-118",
+      "title": "Icinga Volunteer Inquiry",
+      "organisation": "Icinga",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Icinga supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://icinga.com/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 119,
+      "id": "community-119",
+      "title": "Zabbix Volunteer Inquiry",
+      "organisation": "Zabbix",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Zabbix supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://zabbix.com/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 120,
+      "id": "community-120",
+      "title": "Grafana Volunteer Inquiry",
+      "organisation": "Grafana",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Grafana supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://grafana.com/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 121,
+      "id": "community-121",
+      "title": "IXP Manager Volunteer Inquiry",
+      "organisation": "IXP Manager",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "IXP Manager supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://ixpmanager.org/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 122,
+      "id": "community-122",
+      "title": "IX.br Volunteer Inquiry",
+      "organisation": "IX.br",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "IX.br supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://ix.br/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 123,
+      "id": "community-123",
+      "title": "Netnod Volunteer Inquiry",
+      "organisation": "Netnod",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Netnod supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://netnod.se/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 124,
+      "id": "community-124",
+      "title": "LINX Volunteer Inquiry",
+      "organisation": "LINX",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "LINX supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://linx.net/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 125,
+      "id": "community-125",
+      "title": "AMS-IX Volunteer Inquiry",
+      "organisation": "AMS-IX",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "AMS-IX supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://ams-ix.net/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 126,
+      "id": "community-126",
+      "title": "Euro-IX Volunteer Inquiry",
+      "organisation": "Euro-IX",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Euro-IX supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://euro-ix.net/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 127,
+      "id": "community-127",
+      "title": "ESnet Volunteer Inquiry",
+      "organisation": "ESnet",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "ESnet supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://es.net/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 128,
+      "id": "community-128",
+      "title": "CANARIE Volunteer Inquiry",
+      "organisation": "CANARIE",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "CANARIE supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://canarie.ca/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 129,
+      "id": "community-129",
+      "title": "EUNIS Volunteer Inquiry",
+      "organisation": "EUNIS",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "EUNIS supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://eunis.org/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 130,
+      "id": "community-130",
+      "title": "GRNET Volunteer Inquiry",
+      "organisation": "GRNET",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "GRNET supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://grnet.gr/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 131,
+      "id": "community-131",
+      "title": "BELNET Volunteer Inquiry",
+      "organisation": "BELNET",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "BELNET supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://belnet.be/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 132,
+      "id": "community-132",
+      "title": "HEAnet Volunteer Inquiry",
+      "organisation": "HEAnet",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "HEAnet supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://heanet.ie/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 133,
+      "id": "community-133",
+      "title": "DFN Volunteer Inquiry",
+      "organisation": "DFN",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "DFN supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://dfn.de/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 134,
+      "id": "community-134",
+      "title": "CESNET Volunteer Inquiry",
+      "organisation": "CESNET",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "CESNET supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://cesnet.cz/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 135,
+      "id": "community-135",
+      "title": "GARR Volunteer Inquiry",
+      "organisation": "GARR",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "GARR supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://garr.it/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 136,
+      "id": "community-136",
+      "title": "RENATER Volunteer Inquiry",
+      "organisation": "RENATER",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "RENATER supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://renater.fr/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 137,
+      "id": "community-137",
+      "title": "KREONET Volunteer Inquiry",
+      "organisation": "KREONET",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "KREONET supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://kreonet.net/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 138,
+      "id": "community-138",
+      "title": "PERN Volunteer Inquiry",
+      "organisation": "PERN",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "PERN supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://pern.edu.pk/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 139,
+      "id": "community-139",
+      "title": "LEARN Sri Lanka Volunteer Inquiry",
+      "organisation": "LEARN Sri Lanka",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "LEARN Sri Lanka supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://learn.ac.lk/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 140,
+      "id": "community-140",
+      "title": "BdREN Volunteer Inquiry",
+      "organisation": "BdREN",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "BdREN supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://bdren.net.bd/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 141,
+      "id": "community-141",
+      "title": "NREN Nepal Volunteer Inquiry",
+      "organisation": "NREN Nepal",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "NREN Nepal supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://nren.net.np/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 142,
+      "id": "community-142",
+      "title": "REANNZ Volunteer Inquiry",
+      "organisation": "REANNZ",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "REANNZ supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://reannz.co.nz/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 143,
+      "id": "community-143",
+      "title": "SURF Volunteer Inquiry",
+      "organisation": "SURF",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "SURF supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://surf.nl/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 144,
+      "id": "community-144",
+      "title": "AARNet Volunteer Inquiry",
+      "organisation": "AARNet",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "AARNet supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://aarnet.edu.au/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 145,
+      "id": "community-145",
+      "title": "Jisc Volunteer Inquiry",
+      "organisation": "Jisc",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Jisc supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://jisc.ac.uk/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 146,
+      "id": "community-146",
+      "title": "RedCLARA Volunteer Inquiry",
+      "organisation": "RedCLARA",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "RedCLARA supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://redclara.net/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 147,
+      "id": "community-147",
+      "title": "WACREN Volunteer Inquiry",
+      "organisation": "WACREN",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "WACREN supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://wacren.net/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 148,
+      "id": "community-148",
+      "title": "UbuntuNet Alliance Volunteer Inquiry",
+      "organisation": "UbuntuNet Alliance",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "UbuntuNet Alliance supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://ubuntunet.net/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 149,
+      "id": "community-149",
+      "title": "APAN Volunteer Inquiry",
+      "organisation": "APAN",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "APAN supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://apan.net/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 150,
+      "id": "community-150",
+      "title": "ARIN Volunteer Inquiry",
+      "organisation": "ARIN",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "ARIN supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://arin.net/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 151,
+      "id": "community-151",
+      "title": "LACNIC Volunteer Inquiry",
+      "organisation": "LACNIC",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "LACNIC supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://lacnic.net/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 152,
+      "id": "community-152",
+      "title": "NANOG Volunteer Inquiry",
+      "organisation": "NANOG",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "NANOG supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://nanog.org/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 153,
+      "id": "community-153",
+      "title": "NLNOG Volunteer Inquiry",
+      "organisation": "NLNOG",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "NLNOG supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://nlnog.net/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 154,
+      "id": "community-154",
+      "title": "RWNOG Volunteer Inquiry",
+      "organisation": "RWNOG",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "RWNOG supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://rwnog.rw/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 155,
+      "id": "community-155",
+      "title": "ngNOG Volunteer Inquiry",
+      "organisation": "ngNOG",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "ngNOG supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://nog.ng/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 156,
+      "id": "community-156",
+      "title": "Bhutan NOG Volunteer Inquiry",
+      "organisation": "Bhutan NOG",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Bhutan NOG supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://nog.bt/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 157,
+      "id": "community-157",
+      "title": "VNIX-NOG Volunteer Inquiry",
+      "organisation": "VNIX-NOG",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "VNIX-NOG supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://vnnic.vn/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 158,
+      "id": "community-158",
+      "title": "SGNOG Volunteer Inquiry",
+      "organisation": "SGNOG",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "SGNOG supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://sgnog.net/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 159,
+      "id": "community-159",
+      "title": "MyNOG Volunteer Inquiry",
+      "organisation": "MyNOG",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "MyNOG supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://mynog.org/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 160,
+      "id": "community-160",
+      "title": "mnNOG Volunteer Inquiry",
+      "organisation": "mnNOG",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "mnNOG supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://nog.mn/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 161,
+      "id": "community-161",
+      "title": "MMNOG Volunteer Inquiry",
+      "organisation": "MMNOG",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "MMNOG supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://mmnog.net/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 162,
+      "id": "community-162",
+      "title": "LKNOG Volunteer Inquiry",
+      "organisation": "LKNOG",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "LKNOG supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://lknog.lk/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 163,
+      "id": "community-163",
+      "title": "KHNOG Volunteer Inquiry",
+      "organisation": "KHNOG",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "KHNOG supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://khnog.org/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 164,
+      "id": "community-164",
+      "title": "JANOG Volunteer Inquiry",
+      "organisation": "JANOG",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "JANOG supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://janog.gr.jp/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 165,
+      "id": "community-165",
+      "title": "INNOG Volunteer Inquiry",
+      "organisation": "INNOG",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "INNOG supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://innog.net/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 166,
+      "id": "community-166",
+      "title": "IDNOG Volunteer Inquiry",
+      "organisation": "IDNOG",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "IDNOG supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://idnog.or.id/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 167,
+      "id": "community-167",
+      "title": "HKNOG Volunteer Inquiry",
+      "organisation": "HKNOG",
+      "area": "Networking",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "HKNOG supports internet networking and technical community. This is a community contact, with no confirmed vacancy.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://hknog.net/",
+      "keywords": "volunteer community inquiry Internet networking and technical community",
+      "skills": [
+        "Internet networking and technical community"
+      ]
+    },
+    {
+      "rank": 168,
+      "id": "community-168",
+      "title": "Greenstand Volunteer Inquiry",
+      "organisation": "Greenstand",
+      "area": "Environment",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Greenstand works in environmental mapping and technology. Check its public volunteer information for current opportunities.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://greenstand.org/",
+      "keywords": "volunteer community inquiry Environmental mapping and technology",
+      "skills": [
+        "Environmental mapping and technology"
+      ]
+    },
+    {
+      "rank": 169,
+      "id": "community-169",
+      "title": "AI Education Volunteer",
+      "organisation": "EthicsLab",
+      "area": "Technology",
+      "kind": "Programme",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "EthicsLab works in ai literacy and policy. Check its public volunteer information for current opportunities.",
+      "firstStep": "Review the public role descriptions and submit the form if eligible.",
+      "url": "https://www.ethicslabs.ai/join-the-team",
+      "keywords": "volunteer community inquiry AI literacy and policy",
+      "skills": [
+        "AI literacy and policy"
+      ]
+    },
+    {
+      "rank": 170,
+      "id": "community-170",
+      "title": "Samawada Volunteer Inquiry",
+      "organisation": "Samawada",
+      "area": "Environment",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Samawada works in water resources and data. Check its public volunteer information for current opportunities.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://samawada.org/",
+      "keywords": "volunteer community inquiry Water resources and data",
+      "skills": [
+        "Water resources and data"
+      ]
+    },
+    {
+      "rank": 171,
+      "id": "community-171",
+      "title": "GIS Volunteer Network",
+      "organisation": "GISCorps",
+      "area": "Technology",
+      "kind": "Programme",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "GISCorps works in gis and mapping. Check its public volunteer information for current opportunities.",
+      "firstStep": "Register on the official volunteer page. Assignments depend on matching projects.",
+      "url": "https://www.giscorps.org/become-a-volunteer/",
+      "keywords": "volunteer community inquiry GIS and mapping",
+      "skills": [
+        "GIS and mapping"
+      ]
+    },
+    {
+      "rank": 172,
+      "id": "community-172",
+      "title": "Earth.Org Volunteer Inquiry",
+      "organisation": "Earth.Org",
+      "area": "Environment",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Earth.Org works in environmental research. Check its public volunteer information for current opportunities.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://earth.org/",
+      "keywords": "volunteer community inquiry Environmental research",
+      "skills": [
+        "Environmental research"
+      ]
+    },
+    {
+      "rank": 173,
+      "id": "community-173",
+      "title": "Helpful Engineering Volunteer Inquiry",
+      "organisation": "Helpful Engineering",
+      "area": "Engineering",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Helpful Engineering works in engineering projects. Check its public volunteer information for current opportunities.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://helpfulengineering.org/",
+      "keywords": "volunteer community inquiry Engineering projects",
+      "skills": [
+        "Engineering projects"
+      ]
+    },
+    {
+      "rank": 174,
+      "id": "community-174",
+      "title": "Save the Water Volunteer Inquiry",
+      "organisation": "Save the Water",
+      "area": "Environment",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Save the Water works in water research. Check its public volunteer information for current opportunities.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://savethewater.org/",
+      "keywords": "volunteer community inquiry Water research",
+      "skills": [
+        "Water research"
+      ]
+    },
+    {
+      "rank": 175,
+      "id": "community-175",
+      "title": "Carboncopies Foundation Volunteer Inquiry",
+      "organisation": "Carboncopies Foundation",
+      "area": "Research",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Carboncopies Foundation works in neuroscience research. Check its public volunteer information for current opportunities.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://carboncopies.org/",
+      "keywords": "volunteer community inquiry Neuroscience research",
+      "skills": [
+        "Neuroscience research"
+      ]
+    },
+    {
+      "rank": 176,
+      "id": "community-176",
+      "title": "International Water Association Volunteer Inquiry",
+      "organisation": "International Water Association",
+      "area": "Health & science",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "International Water Association works in water research and professional networking. Check its public volunteer information for current opportunities.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://www.iwa-network.org/",
+      "keywords": "volunteer community inquiry Water research and professional networking",
+      "skills": [
+        "Water research and professional networking"
+      ]
+    },
+    {
+      "rank": 177,
+      "id": "community-177",
+      "title": "Scientific Coalition for UAP Studies Volunteer Inquiry",
+      "organisation": "Scientific Coalition for UAP Studies",
+      "area": "Research",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Scientific Coalition for UAP Studies works in research and data analysis. Check its public volunteer information for current opportunities.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://explorescu.org/",
+      "keywords": "volunteer community inquiry Research and data analysis",
+      "skills": [
+        "Research and data analysis"
+      ]
+    },
+    {
+      "rank": 178,
+      "id": "community-178",
+      "title": "IYAP Volunteer Inquiry",
+      "organisation": "IYAP",
+      "area": "Education",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "IYAP works in research methodology and digital publishing. Check its public volunteer information for current opportunities.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://www.iyap.global/",
+      "keywords": "volunteer community inquiry Research methodology and digital publishing",
+      "skills": [
+        "Research methodology and digital publishing"
+      ]
+    },
+    {
+      "rank": 179,
+      "id": "community-179",
+      "title": "READ Research Volunteer Inquiry",
+      "organisation": "READ Research",
+      "area": "Research",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "READ Research works in responsible ai research. Check its public volunteer information for current opportunities.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://readresearch.org/",
+      "keywords": "volunteer community inquiry Responsible AI research",
+      "skills": [
+        "Responsible AI research"
+      ]
+    },
+    {
+      "rank": 180,
+      "id": "community-180",
+      "title": "Leukaemia MedTech Research Volunteer Inquiry",
+      "organisation": "Leukaemia MedTech Research",
+      "area": "Health & science",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Leukaemia MedTech Research works in medical technology research. Check its public volunteer information for current opportunities.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://leukaemiamedtechresearch.org.uk/",
+      "keywords": "volunteer community inquiry Medical technology research",
+      "skills": [
+        "Medical technology research"
+      ]
+    },
+    {
+      "rank": 181,
+      "id": "community-181",
+      "title": "Kaun AI Volunteer Inquiry",
+      "organisation": "Kaun AI",
+      "area": "Data & AI",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Kaun AI works in clinical ai research. Check its public volunteer information for current opportunities.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://kaunai.org/",
+      "keywords": "volunteer community inquiry Clinical AI research",
+      "skills": [
+        "Clinical AI research"
+      ]
+    },
+    {
+      "rank": 182,
+      "id": "community-182",
+      "title": "Youth Share Initiatives Volunteer Inquiry",
+      "organisation": "Youth Share Initiatives",
+      "area": "Data & AI",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Youth Share Initiatives works in ai research and evaluation. Check its public volunteer information for current opportunities.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://youthshareinitiatives.org/",
+      "keywords": "volunteer community inquiry AI research and evaluation",
+      "skills": [
+        "AI research and evaluation"
+      ]
+    },
+    {
+      "rank": 183,
+      "id": "community-183",
+      "title": "Human Continuity Volunteer Inquiry",
+      "organisation": "Human Continuity",
+      "area": "Data & AI",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Human Continuity works in ai ethics research. Check its public volunteer information for current opportunities.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://human-continuity.org/",
+      "keywords": "volunteer community inquiry AI ethics research",
+      "skills": [
+        "AI ethics research"
+      ]
+    },
+    {
+      "rank": 184,
+      "id": "community-184",
+      "title": "Write the Docs Volunteer Inquiry",
+      "organisation": "Write the Docs",
+      "area": "Education",
+      "kind": "Community inquiry",
+      "modality": "Check with host",
+      "location": "Check with host",
+      "level": "Varies",
+      "time": "Flexible / varies",
+      "summary": "Write the Docs works in technical writing. Check its public volunteer information for current opportunities.",
+      "firstStep": "Visit the official site and look for volunteer or community participation. Ask about availability, location, costs and whether the work is unpaid before committing.",
+      "url": "https://writethedocs.org/",
+      "keywords": "volunteer community inquiry Technical writing",
+      "skills": [
+        "Technical writing"
       ]
     }
   ]
