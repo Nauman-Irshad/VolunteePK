@@ -1,5 +1,5 @@
 import * as storage from './store.js';
-import {icon,fields,symbol} from './icons.js';
+import {icon,fields,symbol} from './icons.js?v=fields10';
 
 const $ = id => document.getElementById(id);
 const modal = $('modal');
@@ -172,7 +172,7 @@ function assignmentCard(role) {
   return `<article class="card assignment" data-id="${esc(role.id)}">
     <div class="assignment-banner">${brand(role)}<span class="mode-label">${esc(role.modality||'Remote')}</span></div>
     <div class="assignment-body"><h3><button data-action="details">${esc(role.title)}</button></h3>
-    <p class="assignment-org">${esc(role.organisation)}</p>${role.id.startsWith('oss-')?'<p class="assignment-org">Open-source contribution · Unpaid</p>':role.id.startsWith('community-')?'<p class="assignment-org">'+esc(role.kind)+'</p>':''}
+    <p class="assignment-org">${esc(role.organisation)}</p>${(role.id.startsWith('oss-')||role.id.startsWith('gh-'))?'<p class="assignment-org">Open-source contribution · Unpaid</p>':role.id.startsWith('community-')?'<p class="assignment-org">'+esc(role.kind)+'</p>':''}
     <div class="compact-facts"><span>${icon('globe',13)} ${esc(role.location||'Online')}</span>
     <span>${icon('clock',13)} ${esc(role.time)}</span></div></div></article>`;
 }
@@ -196,7 +196,7 @@ function renderCards() {
   $('filters').classList.toggle('active',Boolean(numActive));
   $('reset').hidden=!query&&!numActive&&field==='All';
   $('resultCount').textContent=rows.length===1?'1 opportunity':rows.length+' opportunities';
-  const order=['Technology','Data & AI','Networking','Research','Health & science','Engineering','Education','Environment','Business','Languages','Design'];
+  const order=['Technology','Artificial Intelligence','Cybersecurity','Bioinformatics','UI/UX Design','Accessibility','Environmental Science','Finance','Data & AI','Networking','Research','Health & science','Engineering','Education','Environment','Business','Languages','Design'];
   const groups=new Map();
   for(const row of rows) {
     if(!groups.has(row.area)) groups.set(row.area,[]);
@@ -476,7 +476,7 @@ function bind() {
   document.querySelectorAll('[data-icon]').forEach(el=>{
     el.outerHTML=icon(el.dataset.icon,el.dataset.icon==='search'?21:18);
   });
-  $('areas').innerHTML=Object.entries(fields).map(([area,[glyph]])=>
+  $('areas').innerHTML=Object.entries(fields).filter(([area])=>area==='All'||catalogue.some(x=>x.area===area)).map(([area,[glyph]])=>
     `<button class="chip" data-area="${esc(area)}">${icon(glyph,17)}${esc(area==='Technology'?'IT Volunteer':area)}</button>`
   ).join('');
   $('areas').onclick=event=>{
@@ -508,7 +508,7 @@ function bind() {
     };
   }
   const areaSelect=$('areaSelect'), hostSelect=$('hostSelect');
-  for(const area of Object.keys(fields).filter(x=>x!=='All')) areaSelect.add(new Option(area,area));
+  for(const area of Object.keys(fields).filter(x=>x!=='All')) { const option=new Option(area,area); option.disabled=!catalogue.some(x=>x.area===area); if(option.disabled) option.textContent=area+' (no listings)'; areaSelect.add(option); }
   for(const org of [...new Set(catalogue.map(x=>x.organisation))].sort()) hostSelect.add(new Option(org,org));
   let host='';
   $('applySidebar').onclick=()=>{
