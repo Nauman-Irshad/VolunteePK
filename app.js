@@ -116,7 +116,7 @@ function card(role) {
     ${link(role.url,'Visit original source')}</article>`;
   }
   return `<article class="card" data-id="${id}">
-    <div class="card-head">${symbol(role)}
+    <div class="card-head">${brand(role)}
       <div><h3><button data-action="details">${title}</button></h3><p>${esc(role.organisation)}</p></div>
     </div>${bookmarkButton(role)}
     <p class="summary">${esc(role.summary)}</p>
@@ -138,13 +138,48 @@ function matches(item,query) {
   const searchable=normalise([item.title,item.organisation,item.summary,item.keywords,item.skills?.join(' '),item.area,item.kind,item.notes,item.time,'remote'].join(' '));
   return normalise(query).split(' ').every(term=>term.length<=2?searchable.split(' ').includes(term):searchable.includes(term));
 }
+const logoDomains = new Map(Object.entries({
+  "DataKind": "datakind.org",
+  "TED Translators": "ted.com",
+  "Humanitarian OpenStreetMap Team": "hotosm.org",
+  "scikit-learn": "scikit-learn.org",
+  "Cochrane Crowd": "cochrane.org",
+  "Schoolhouse.world": "schoolhouse.world",
+  "WordPress": "wordpress.org",
+  "United Nations Volunteers": "unv.org",
+  "Mozilla Common Voice": "mozilla.org",
+  "OpenMRS": "openmrs.org",
+  "Galaxy Zoo · Zooniverse": "zooniverse.org",
+  "Catchafire": "catchafire.org",
+  "Smithsonian Institution": "si.edu",
+  "pandas": "pandas.pydata.org",
+  "iNaturalist": "inaturalist.org",
+  "OWASP Foundation": "owasp.org",
+  "LibriVox": "librivox.org",
+  "KiCad": "kicad.org",
+  "Distributed Proofreaders": "pgdp.net",
+  "WordPress Polyglots": "wordpress.org",
+  "GitHub": "github.com"
+}));
+function brand(role) {
+  const domain=logoDomains.get(role.organisation);
+  if(!domain) return symbol(role);
+  return `<span class="brand-art"><img src="https://www.google.com/s2/favicons?domain=${domain}&amp;sz=128" data-host="${domain}" alt="" referrerpolicy="no-referrer" width="56" height="56">${symbol(role)}</span>`;
+}
+document.addEventListener('error', event=>{
+  const image=event.target;
+  if(!image.matches?.('.brand-art img')) return;
+  if(image.dataset.host){
+    image.src='https://icons.duckduckgo.com/ip3/'+image.dataset.host+'.ico';
+    delete image.dataset.host;
+  } else image.remove();
+},true);
 function assignmentCard(role) {
   return `<article class="card assignment" data-id="${esc(role.id)}">
-    <div class="assignment-banner"><div class="org-mark">${symbol(role)}<strong>${esc(role.organisation)}</strong></div><span class="remote-label">Remote</span></div>
-    <div class="assignment-body"><h3><button data-action="details" title="${esc(role.title)}">${esc(role.title)}</button></h3>
-    <p class="assignment-org">${esc(role.organisation)}</p>
-    <div class="assignment-facts"><span>${icon('globe',14)} Online</span><span>${icon('clock',14)} ${esc(role.time)}</span><span>${icon('tag',14)} ${esc(role.kind)}</span></div>
-    <div class="assignment-bottom"><span>${esc(role.area)}</span>${bookmarkButton(role)}</div></div></article>`;
+    <div class="assignment-banner">${brand(role)}${bookmarkButton(role)}</div>
+    <div class="assignment-body"><p class="assignment-org">${esc(role.organisation)}</p>
+    <h3><button data-action="details">${esc(role.title)}</button></h3>
+    <span class="duration">${icon('clock',14)} ${esc(role.time)}</span></div></article>`;
 }
 function renderCards() {
   const query=$('query').value;
@@ -161,7 +196,7 @@ function renderCards() {
   $('reset').hidden=!query&&!numActive&&field==='All';
   $('resultCount').textContent=rows.length===1?'1 opportunity':rows.length+' opportunities';
   $('cards').innerHTML=rows.length?rows.slice(0,limit).map(assignmentCard).join(''):
-    (catalogue.length ? none('search','No matching opportunities','Try a broader search or remove a filter.','reset','Clear filters'):
+    (catalogue.length ? none('search','No matching opportunities','Try a broader search or remove a filter.','reset','Clear search'):
       none('globe','Directory unavailable','Check your connection and try again.','reload','Reload directory'));
   $('more').hidden=rows.length<=limit;
   for (const el of $('areas').children) el.setAttribute('aria-pressed',String(el.dataset.area===field));
@@ -197,7 +232,7 @@ function filterDialog() {
 function details(role) {
   if(!role) return;
   const app=findApp(projectKey(role.id));
-  openDialog(role.title,`<div class="row-title">${symbol(role)}<span>${esc(role.organisation)}</span>${bookmarkButton(role)}</div>
+  openDialog(role.title,`<div class="row-title">${brand(role)}<span>${esc(role.organisation)}</span>${bookmarkButton(role)}</div>
     <p>${esc(role.summary)}</p>${tags(role)}
     <div class="card-info"><span>${icon('tag',16)}${esc(role.kind)}</span>${facts(role)}
     <span>${icon('chart',16)}${esc(role.level)}</span></div>
