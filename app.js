@@ -165,10 +165,10 @@ let organisationLogos = {};
 function brand(role) {
   const image=organisationLogos[role.organisation];
   const repoOwner=/^[a-z0-9][a-z0-9-]{0,38}\/[a-z0-9_.-]+$/i.test(role.organisation) ? role.organisation.split('/')[0] : '';
-  const src=image || (repoOwner ? 'https://github.com/'+encodeURIComponent(repoOwner)+'.png?size=96' : '');
+  const src=image;
   return src
     ? `<span class="brand-art"><img src="${esc(src)}" alt="${esc(role.organisation)}" width="40" height="40" loading="lazy" data-brand-image></span>`
-    : `<span class="brand-art"><strong>${esc(role.organisation)}</strong></span>`;
+    : repoOwner ? `<span class="brand-art" aria-label="GitHub contribution">${icon('code',28)}</span>` : `<span class="brand-art"><strong>${esc(role.organisation)}</strong></span>`;
 }
 document.addEventListener('error',event=>{
   const image=event.target;
@@ -586,7 +586,7 @@ async function init() {
   repaint();
   navigate();
 }
-fetch('./db/logos.json').then(r=>r.ok?r.json():{}).then(data=>{
+fetch('./db/logos.json?v=13').then(r=>r.ok?r.json():{}).then(data=>{
   organisationLogos=data;
   if(catalogue.length) {renderCards();if(currentPage()==='detail') renderDetail();}
 }).catch(()=>{});
