@@ -10,7 +10,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg?v=2">
   <link rel="preload" href="assets/sans-700.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/students.webp" as="image">
-  <link rel="stylesheet" href="style.css?v=unv-2">
+  <link rel="stylesheet" href="style.css?v=green-hero-1">
   <script type="module" src="app.js?v=unv-2"></script>
 </head>
 <body>
@@ -32,11 +32,15 @@
     <div id="storageWarning" class="warning" role="status" hidden></div>
     <section id="explore" aria-labelledby="heroHeading">
       <div class="hero">
-        <h1 id="heroHeading">Explore volunteer opportunities</h1>
+        <div class="hero-copy">
+          <h1 id="heroHeading">Go global.<br><span>Start from home.</span></h1>
+          <p>Find remote volunteer opportunities for Pakistani students.</p>
         <form id="searchForm" class="searchbox" role="search">
           <input id="query" aria-label="Search opportunities" type="search" autocomplete="off" maxlength="150" placeholder="Enter title keywords">
           <button type="submit" class="primary">Search</button>
         </form>
+        </div>
+        <img class="hero-img" src="assets/students.webp" width="1536" height="1024" alt="" fetchpriority="high">
       </div>
       <div id="results">
         <aside class="filter-panel" aria-label="Filters">
