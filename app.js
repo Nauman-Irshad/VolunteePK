@@ -7,7 +7,7 @@ const pages = ['explore','saved','tracker','learn'];
 const emptyFilters = {level:'', time:'', kind:''};
 let filters = {...emptyFilters};
 let catalogue = [], applications = [], bookmarks = [];
-let field = 'All', limit = 9, noticeTimeout, countdown;
+let field = 'All', limit = 10, noticeTimeout, countdown;
 const channel = typeof BroadcastChannel === 'function' ? new BroadcastChannel('gsb-personal-v1') : null;
 
 // Every interpolated record or input is plain text, including imported backups.
@@ -84,7 +84,7 @@ function navigate() {
     if(el.hash==='#'+page) el.setAttribute('aria-current','page');
     else el.removeAttribute('aria-current');
   });
-  document.title=({explore:'Remote volunteering',saved:'Saved opportunities',tracker:'My applications',learn:'Student resources'})[page]+' | GlobalSkill Bridge';
+  document.title=({explore:'Remote volunteering',saved:'Saved opportunities',tracker:'My applications',learn:'Student resources'})[page]+' | Free Pak Volunteer';
   if(page!=='learn') stopTimer();
   if(page==='tracker') renderTracker();
   if(page==='saved') renderSaved();
@@ -116,7 +116,7 @@ function card(role) {
     ${link(role.url,'Visit original source')}</article>`;
   }
   return `<article class="card" data-id="${id}">
-    <div class="card-head">${symbol(role)}
+    <div class="card-head">${brand(role)}
       <div><h3><button data-action="details">${title}</button></h3><p>${esc(role.organisation)}</p></div>
     </div>${bookmarkButton(role)}
     <p class="summary">${esc(role.summary)}</p>
@@ -138,6 +138,49 @@ function matches(item,query) {
   const searchable=normalise([item.title,item.organisation,item.summary,item.keywords,item.skills?.join(' '),item.area,item.kind,item.notes,item.time,'remote'].join(' '));
   return normalise(query).split(' ').every(term=>term.length<=2?searchable.split(' ').includes(term):searchable.includes(term));
 }
+const logoDomains = new Map(Object.entries({
+  "DataKind": "datakind.org",
+  "TED Translators": "ted.com",
+  "Humanitarian OpenStreetMap Team": "hotosm.org",
+  "scikit-learn": "scikit-learn.org",
+  "Cochrane Crowd": "cochrane.org",
+  "Schoolhouse.world": "schoolhouse.world",
+  "WordPress": "wordpress.org",
+  "United Nations Volunteers": "unv.org",
+  "Mozilla Common Voice": "mozilla.org",
+  "OpenMRS": "openmrs.org",
+  "Galaxy Zoo · Zooniverse": "zooniverse.org",
+  "Catchafire": "catchafire.org",
+  "Smithsonian Institution": "si.edu",
+  "pandas": "pandas.pydata.org",
+  "iNaturalist": "inaturalist.org",
+  "OWASP Foundation": "owasp.org",
+  "LibriVox": "librivox.org",
+  "KiCad": "kicad.org",
+  "Distributed Proofreaders": "pgdp.net",
+  "WordPress Polyglots": "wordpress.org",
+  "GitHub": "github.com"
+}));
+function brand(role) {
+  const domain=logoDomains.get(role.organisation);
+  if(!domain) return symbol(role);
+  return `<span class="brand-art"><img src="https://www.google.com/s2/favicons?domain=${domain}&amp;sz=128" data-host="${domain}" alt="" referrerpolicy="no-referrer" width="56" height="56">${symbol(role)}</span>`;
+}
+document.addEventListener('error', event=>{
+  const image=event.target;
+  if(!image.matches?.('.brand-art img')) return;
+  if(image.dataset.host){
+    image.src='https://icons.duckduckgo.com/ip3/'+image.dataset.host+'.ico';
+    delete image.dataset.host;
+  } else image.remove();
+},true);
+function assignmentCard(role) {
+  return `<article class="card assignment" data-id="${esc(role.id)}">
+    <div class="assignment-banner">${brand(role)}${bookmarkButton(role)}</div>
+    <div class="assignment-body"><p class="assignment-org">${esc(role.organisation)}</p>
+    <h3><button data-action="details">${esc(role.title)}</button></h3>
+    <span class="duration">${icon('clock',14)} ${esc(role.time)}</span></div></article>`;
+}
 function renderCards() {
   const query=$('query').value;
   const rows=catalogue.filter(item=>
@@ -152,8 +195,8 @@ function renderCards() {
   $('filters').classList.toggle('active',Boolean(numActive));
   $('reset').hidden=!query&&!numActive&&field==='All';
   $('resultCount').textContent=rows.length===1?'1 opportunity':rows.length+' opportunities';
-  $('cards').innerHTML=rows.length?rows.slice(0,limit).map(card).join(''):
-    (catalogue.length ? none('search','No matching opportunities','Try a broader search or remove a filter.','reset','Clear filters'):
+  $('cards').innerHTML=rows.length?rows.slice(0,limit).map(assignmentCard).join(''):
+    (catalogue.length ? none('search','No matching opportunities','Try a broader search or remove a filter.','reset','Clear search'):
       none('globe','Directory unavailable','Check your connection and try again.','reload','Reload directory'));
   $('more').hidden=rows.length<=limit;
   for (const el of $('areas').children) el.setAttribute('aria-pressed',String(el.dataset.area===field));
@@ -162,7 +205,7 @@ function resetFilters() {
   $('query').value='';
   filters={...emptyFilters};
   field='All';
-  limit=9;
+  limit=10;
   $('areas').scrollLeft=0;
   renderCards();
 }
@@ -180,7 +223,7 @@ function filterDialog() {
   $('filterForm').onsubmit=event=>{
     event.preventDefault();
     filters=Object.fromEntries(new FormData(event.currentTarget));
-    limit=9;
+    limit=10;
     renderCards();
     modal.close();
   };
@@ -189,7 +232,7 @@ function filterDialog() {
 function details(role) {
   if(!role) return;
   const app=findApp(projectKey(role.id));
-  openDialog(role.title,`<div class="row-title">${symbol(role)}<span>${esc(role.organisation)}</span>${bookmarkButton(role)}</div>
+  openDialog(role.title,`<div class="row-title">${brand(role)}<span>${esc(role.organisation)}</span>${bookmarkButton(role)}</div>
     <p>${esc(role.summary)}</p>${tags(role)}
     <div class="card-info"><span>${icon('tag',16)}${esc(role.kind)}</span>${facts(role)}
     <span>${icon('chart',16)}${esc(role.level)}</span></div>
@@ -331,7 +374,7 @@ function backupDialog() {
       const blob=await storage.backupFile();
       const url=URL.createObjectURL(blob);
       const a=document.createElement('a');
-      a.download='GlobalSkill-Bridge-'+new Date().toISOString().slice(0,10)+'.json';
+      a.download='Free-Pak-Volunteer-'+new Date().toISOString().slice(0,10)+'.json';
       a.href=url;
       document.body.append(a);
       a.click();
@@ -341,7 +384,7 @@ function backupDialog() {
   };
   $('restore').onclick=()=>{$('backupFile').value='';$('backupFile').click();};
   $('clearData').onclick=()=>confirmAction('Delete your data?',
-    'All applications, notes and bookmarks for GlobalSkill Bridge will be removed from this browser. You can only recover them from a backup.',
+    'All applications, notes and bookmarks for Free Pak Volunteer will be removed from this browser. You can only recover them from a backup.',
     'Delete my data',()=>commit(storage.clearLists(),'Applications and bookmarks removed'));
 }
 $('backupFile').onchange=async event=>{
@@ -369,7 +412,7 @@ $('backupFile').onchange=async event=>{
       else btn.disabled=false;
     };
   } catch {
-    statusMessage('Invalid backup. Choose a GlobalSkill Bridge JSON file. No entries were changed.');
+    statusMessage('Invalid backup. Choose a Free Pak Volunteer JSON file. No entries were changed.');
   }
 };
 
@@ -434,11 +477,11 @@ function bind() {
     const button=event.target.closest('button');
     if(!button)return;
     field=button.dataset.area;
-    limit=9;
+    limit=10;
     renderCards();
     button.scrollIntoView({inline:'nearest',block:'nearest'});
   };
-  $('query').oninput=()=>{limit=9;renderCards();};
+  $('query').oninput=()=>{limit=10;renderCards();};
   const short=matchMedia('(max-width:940px)');
   const searchHint=()=>{$('query').placeholder=short.matches?'Role or skill':'Search by role, skill or organisation';};
   short.addEventListener('change',searchHint);
@@ -450,11 +493,18 @@ function bind() {
     $('results').scrollIntoView({block:'start'});
   };
   $('sort').onchange=renderCards;
+  for (const [id,list] of [['gridView',false],['listView',true]]) {
+    $(id).onclick=()=>{
+      $('cards').classList.toggle('list-view',list);
+      $('gridView').setAttribute('aria-pressed',String(!list));
+      $('listView').setAttribute('aria-pressed',String(list));
+    };
+  }
   $('filters').onclick=filterDialog;
   $('reset').onclick=resetFilters;
   $('more').onclick=()=>{
     const first=limit;
-    limit+=9;renderCards();
+    limit+=10;renderCards();
     $('cards').children[first]?.querySelector('h3 button')?.focus({preventScroll:true});
   };
   $('add').onclick=()=>editor();
