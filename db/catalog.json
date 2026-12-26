@@ -1,0 +1,383 @@
+{
+  "version": "7ec43f6e1e56c731",
+  "opportunities": [
+    {
+      "rank": 1,
+      "id": "datakind",
+      "title": "Data Science Volunteer",
+      "organisation": "DataKind",
+      "area": "Data & AI",
+      "kind": "Programme",
+      "level": "Some experience",
+      "time": "Project-based",
+      "summary": "Analyse real datasets with nonprofits working on health, poverty and climate.",
+      "firstStep": "Create a volunteer profile on Rosterfy. Describe a data project you worked on and watch for remote calls that fit your skills.",
+      "url": "https://www.datakind.org/join-us/volunteer/",
+      "keywords": "statistics data analytics science AI machine learning Python SQL modelling quantitative",
+      "skills": [
+        "Data analysis",
+        "Python"
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "ted",
+      "title": "Subtitle Translator",
+      "organisation": "TED Translators",
+      "area": "Languages",
+      "kind": "Programme",
+      "level": "Some experience",
+      "time": "Flexible",
+      "summary": "Translate talks into another language so more people can follow them.",
+      "firstStep": "Read the translator guidelines and apply for your language pair. You will need a strong grasp of both languages and the time to review a full talk.",
+      "url": "https://www.ted.com/participate/translate",
+      "keywords": "urdu english subtitles accessibility translation localisation localization bilingual",
+      "skills": [
+        "Translation",
+        "Subtitling"
+      ]
+    },
+    {
+      "rank": 3,
+      "id": "hot",
+      "title": "Humanitarian Mapper",
+      "organisation": "Humanitarian OpenStreetMap Team",
+      "area": "Data & AI",
+      "kind": "Project",
+      "level": "Beginner",
+      "time": "Flexible",
+      "summary": "Trace roads and buildings on satellite images to help disaster response teams.",
+      "firstStep": "Sign in with OpenStreetMap on the HOT Tasking Manager. Choose a beginner task, read its local instructions and try one small map square.",
+      "url": "https://tasks.hotosm.org/",
+      "keywords": "GIS geospatial satellite geography humanitarian maps disaster response mapping openstreetmap HOT",
+      "skills": [
+        "Mapping",
+        "GIS"
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "sklearn",
+      "title": "Machine Learning Contributor",
+      "organisation": "scikit-learn",
+      "area": "Technology",
+      "kind": "Project",
+      "level": "Some experience",
+      "time": "Flexible",
+      "summary": "Improve a Python machine learning example or help reproduce a reported issue.",
+      "firstStep": "Read the contribution policy first. Pick a documented issue, reproduce it locally and discuss the result with the maintainers before submitting work.",
+      "url": "https://scikit-learn.org/stable/developers/contributing.html",
+      "keywords": "artificial intelligence ML AI open source data science software programming python",
+      "skills": [
+        "Machine learning",
+        "Python"
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "cochrane",
+      "title": "Health Research Screener",
+      "organisation": "Cochrane Crowd",
+      "area": "Health & science",
+      "kind": "Project",
+      "level": "Beginner",
+      "time": "Flexible",
+      "summary": "Review research summaries to help identify studies for health evidence reviews.",
+      "firstStep": "Register with Cochrane Crowd and complete the training for a screening task. Use the examples to practise before classifying live records.",
+      "url": "https://crowd.cochrane.org/",
+      "keywords": "medical AI pharmacy pharmaceutical biotech biotechnology medicine clinical trials health screening research",
+      "skills": [
+        "Research",
+        "Healthcare"
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "schoolhouse",
+      "title": "Online Peer Tutor",
+      "organisation": "Schoolhouse.world",
+      "area": "Education",
+      "kind": "Programme",
+      "level": "Some experience",
+      "time": "Scheduled",
+      "summary": "Help other students understand a subject you know well in live online sessions.",
+      "firstStep": "Choose a subject, check current age and certification requirements and complete tutor training. Pick a time that works in your time zone.",
+      "url": "https://schoolhouse.world/become-a-tutor",
+      "keywords": "teaching tutoring mathematics math mentor mentoring SAT study",
+      "skills": [
+        "Teaching",
+        "Mentoring"
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "wpdesign",
+      "title": "Interface Design Contributor",
+      "organisation": "WordPress",
+      "area": "Design",
+      "kind": "Project",
+      "level": "Some experience",
+      "time": "Flexible",
+      "summary": "Review designs for the block editor and suggest ways to make it easier to use.",
+      "firstStep": "Read the design handbook, find a discussion marked for design feedback and explain a specific usability improvement. Use the shared Figma library for mockups.",
+      "url": "https://make.wordpress.org/design/",
+      "keywords": "ui ux interface user research graphic front end web design open source figma",
+      "skills": [
+        "UI/UX",
+        "Figma"
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "unv",
+      "title": "Online Volunteer Assignments",
+      "organisation": "United Nations Volunteers",
+      "area": "Business",
+      "kind": "Directory",
+      "level": "Varies",
+      "time": "Up to 20 h/week",
+      "summary": "Browse short assignments with UN teams, public institutions and civil society groups.",
+      "firstStep": "You must be at least 18. Register on the Unified Volunteering Platform and filter for online assignments. Check the skills, deadline and hours of each listing. Assignments last up to 12 weeks.",
+      "url": "https://www.unv.org/become-online-volunteer",
+      "keywords": "UN UNV humanitarian business BBA management writing communications outreach research programme",
+      "skills": [
+        "Outreach",
+        "Research"
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "mozilla",
+      "title": "Voice Data Reviewer",
+      "organisation": "Mozilla Common Voice",
+      "area": "Data & AI",
+      "kind": "Project",
+      "level": "Beginner",
+      "time": "Flexible",
+      "summary": "Listen to short recordings and check whether the speaker read the sentence correctly.",
+      "firstStep": "Choose a language you understand well. Read the validation rules, then use the listening task to check a few clips. You can help without recording your own voice.",
+      "url": "https://commonvoice.mozilla.org/en",
+      "keywords": "artificial intelligence AI machine learning NLP speech audio Urdu natural language processing dataset validation annotation",
+      "skills": [
+        "Speech AI",
+        "Data labelling"
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "openmrs",
+      "title": "Health Software Contributor",
+      "organisation": "OpenMRS",
+      "area": "Technology",
+      "kind": "Project",
+      "level": "Some experience",
+      "time": "Flexible",
+      "summary": "Work on a small software issue for an open-source medical records system.",
+      "firstStep": "Follow the developer checklist and join the community. Set up a local development environment and discuss an introductory ticket before starting.",
+      "url": "https://devmanual.openmrs.org/what_next/devchecklist/",
+      "keywords": "healthcare medicine Java frontend open source software computer science programming health medical",
+      "skills": [
+        "Coding",
+        "Health IT"
+      ]
+    },
+    {
+      "rank": 11,
+      "id": "galaxy",
+      "title": "Galaxy Image Classifier",
+      "organisation": "Galaxy Zoo · Zooniverse",
+      "area": "Health & science",
+      "kind": "Project",
+      "level": "Beginner",
+      "time": "Flexible",
+      "summary": "Study telescope images and answer questions about the shapes of galaxies.",
+      "firstStep": "Open an active classification workflow, take the tutorial and use the field guide as you label each image.",
+      "url": "https://www.zooniverse.org/projects/zookeeper/galaxy-zoo",
+      "keywords": "astronomy space research classification data image annotation citizen science",
+      "skills": [
+        "Image labelling",
+        "Astronomy"
+      ]
+    },
+    {
+      "rank": 12,
+      "id": "catchafire",
+      "title": "Nonprofit Skills Projects",
+      "organisation": "Catchafire",
+      "area": "Business",
+      "kind": "Directory",
+      "level": "Varies",
+      "time": "Project-based",
+      "summary": "Find nonprofit projects in marketing, finance, design or IT, or offer a one-hour call.",
+      "firstStep": "Set up your skills profile and choose a call or a project. Check location, time zone, experience and deliverables before applying. Projects typically take 5 to 50 hours.",
+      "url": "https://www.catchafire.org/volunteers/",
+      "keywords": "business BBA management finance analysis IT marketing communications branding design strategy power bi analytics",
+      "skills": [
+        "Marketing",
+        "Strategy"
+      ]
+    },
+    {
+      "rank": 13,
+      "id": "smithsonian",
+      "title": "Digital Archive Transcriber",
+      "organisation": "Smithsonian Institution",
+      "area": "Education",
+      "kind": "Project",
+      "level": "Beginner",
+      "time": "Flexible",
+      "summary": "Turn handwritten field notes and historical records into searchable text.",
+      "firstStep": "Read the instructions for a collection and pick an unfinished page. Even a few lines help. Save your work or submit a finished page for review.",
+      "url": "https://transcription.si.edu/",
+      "keywords": "archive history museums science digital humanities English writing transcription",
+      "skills": [
+        "Transcription",
+        "History"
+      ]
+    },
+    {
+      "rank": 14,
+      "id": "pandas",
+      "title": "Python Library Contributor",
+      "organisation": "pandas",
+      "area": "Technology",
+      "kind": "Project",
+      "level": "Some experience",
+      "time": "Flexible",
+      "summary": "Improve data analysis tools by checking examples, reporting bugs or documenting fixes.",
+      "firstStep": "Read the contributor guide. Look for a suitable unclaimed issue, check you can reproduce it and start with a focused test or documentation correction.",
+      "url": "https://pandas.pydata.org/docs/development/contributing.html",
+      "keywords": "python ML AI data analysis analytics programming software open source dataframes",
+      "skills": [
+        "Python",
+        "Data analysis"
+      ]
+    },
+    {
+      "rank": 15,
+      "id": "nature",
+      "title": "Biodiversity Identifier",
+      "organisation": "iNaturalist",
+      "area": "Health & science",
+      "kind": "Project",
+      "level": "Some experience",
+      "time": "Flexible",
+      "summary": "Identify plants or animals in community photos and share how you recognised them.",
+      "firstStep": "Sign in to Identify, select a group of organisms you know and review observations that need an ID. Only suggest the level of detail you can support.",
+      "url": "https://www.inaturalist.org/observations/identify",
+      "keywords": "biology environment ecology conservation wildlife biotechnology biotech citizen science biodiversity",
+      "skills": [
+        "Biology",
+        "Conservation"
+      ]
+    },
+    {
+      "rank": 16,
+      "id": "owasp",
+      "title": "Security Documentation Editor",
+      "organisation": "OWASP Foundation",
+      "area": "Technology",
+      "kind": "Project",
+      "level": "Some experience",
+      "time": "Flexible",
+      "summary": "Make defensive software security guidance clearer for developers.",
+      "firstStep": "Read the Cheat Sheet Series contribution guide and look for wording that could confuse a reader. Discuss larger edits with the team before starting.",
+      "url": "https://owasp.org/projects/cheat-sheet-series",
+      "keywords": "cybersecurity cyber security secure development writing documentation software open source",
+      "skills": [
+        "Cybersecurity",
+        "Writing"
+      ]
+    },
+    {
+      "rank": 17,
+      "id": "librivox",
+      "title": "Audiobook Narrator",
+      "organisation": "LibriVox",
+      "area": "Languages",
+      "kind": "Programme",
+      "level": "Beginner",
+      "time": "Flexible",
+      "summary": "Record a chapter of a public-domain book for a free audiobook library.",
+      "firstStep": "Read the recording guide, register on the forum and choose a beginner-friendly group project. You will need a microphone and a quiet place to record.",
+      "url": "https://librivox.org/pages/volunteer-for-librivox/",
+      "keywords": "voice English Urdu audiobook reading accessibility language narration audio",
+      "skills": [
+        "Narration",
+        "Audio"
+      ]
+    },
+    {
+      "rank": 18,
+      "id": "kicad",
+      "title": "Electronics Library Contributor",
+      "organisation": "KiCad",
+      "area": "Technology",
+      "kind": "Project",
+      "level": "Some experience",
+      "time": "Flexible",
+      "summary": "Create or correct electronic symbols and footprints for circuit designers.",
+      "firstStep": "Check the library conventions and find an existing part you can verify against its datasheet. Submit the correction to the appropriate library on GitLab.",
+      "url": "https://www.kicad.org/libraries/contribute/",
+      "keywords": "EE electrical engineering electronics PCB circuit boards CAD schematic components hardware open source",
+      "skills": [
+        "Electronics",
+        "PCB design"
+      ]
+    },
+    {
+      "rank": 19,
+      "id": "proof",
+      "title": "Digital Book Proofreader",
+      "organisation": "Distributed Proofreaders",
+      "area": "Languages",
+      "kind": "Project",
+      "level": "Beginner",
+      "time": "Flexible",
+      "summary": "Compare scanned book pages with digital text and fix transcription errors.",
+      "firstStep": "Try the walkthrough before registering. Pick a page in an available beginner round and follow the formatting and proofreading rules for that project.",
+      "url": "https://www.pgdp.net/c/",
+      "keywords": "Project Gutenberg OCR English proofreading editing literature education text writing",
+      "skills": [
+        "Proofreading",
+        "Editing"
+      ]
+    },
+    {
+      "rank": 20,
+      "id": "polyglots",
+      "title": "Software Translator",
+      "organisation": "WordPress Polyglots",
+      "area": "Languages",
+      "kind": "Project",
+      "level": "Some experience",
+      "time": "Flexible",
+      "summary": "Translate interface text for WordPress, themes and plugins into your language.",
+      "firstStep": "Choose a language team and read its glossary. Start with a few untranslated phrases and submit suggestions to the local reviewers.",
+      "url": "https://make.wordpress.org/polyglots/handbook/translating/how-to-translate/",
+      "keywords": "open source Urdu English translation software localization localisation language UX",
+      "skills": [
+        "Localisation",
+        "Translation"
+      ]
+    },
+    {
+      "rank": 21,
+      "id": "github",
+      "title": "First Open Source Issues",
+      "organisation": "GitHub",
+      "area": "Technology",
+      "kind": "Directory",
+      "level": "Varies",
+      "time": "Flexible",
+      "summary": "Explore repositories that highlight starter issues for new contributors.",
+      "firstStep": "Choose a project in a language you know. Check recent activity, read its contribution guide and confirm the issue is open and available before you begin.",
+      "url": "https://github.com/topics/good-first-issue",
+      "keywords": "software programming web development open source technology coding GitHub javascript",
+      "skills": [
+        "Open source",
+        "Coding"
+      ]
+    }
+  ]
+}

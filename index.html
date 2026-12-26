@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Find remote volunteering projects for students in Pakistan. Explore by skill, save opportunities and track your applications for free.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'; connect-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'">
+  <title>GlobalSkill Bridge | Remote volunteering for students</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preload" href="assets/sans-700.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/students.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="#explore" aria-label="GlobalSkill Bridge home"><img src="assets/mark.svg" alt="" width="40" height="40"><span>GlobalSkill <b>Bridge</b></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#explore" aria-current="page"><i data-icon="compass"></i>Explore</a>
+        <a href="#tracker"><i data-icon="folder"></i>My applications</a>
+        <a href="#learn"><i data-icon="book"></i>Resources</a>
+      </nav>
+      <a class="saved-link" href="#saved"><i data-icon="bookmark"></i>Saved <span id="savedCount">0</span></a>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <noscript>Enable JavaScript to search the directory and save applications.</noscript>
+    <div id="storageWarning" class="warning" role="status" hidden></div>
+    <section id="explore" aria-labelledby="heroHeading">
+      <div class="hero">
+        <div class="hero-copy">
+          <h1 id="heroHeading">Go global.<br><span>Start from <span class="swash">home.<svg viewBox="0 0 190 15" aria-hidden="true" preserveAspectRatio="none"><path d="M3 11Q89 -6 185 9Q189 10 184 12C115 6 67 7 5 15Q0 15 3 11" fill="#f1b332"/></svg></span></span></h1>
+          <p>Find remote volunteer opportunities for Pakistani students.</p>
+          <form id="searchForm" class="searchbox" role="search">
+            <i data-icon="search"></i>
+            <input id="query" aria-label="Search opportunities" type="search" autocomplete="off" maxlength="150" placeholder="Search by role, skill or organisation">
+            <button type="submit" class="primary">Search</button>
+          </form>
+        </div>
+        <img class="hero-img" src="assets/students.webp" fetchpriority="high" width="1536" height="1024" alt="">
+      </div>
+      <div id="results">
+        <div class="section-head">
+          <h2>Explore opportunities</h2>
+          <button class="outline" id="filters"><i data-icon="sliders"></i>Filters<span id="filterCount" hidden></span></button>
+        </div>
+        <div id="areas" class="chip-scroll" role="group" aria-label="Filter by field"></div>
+        <div class="listing-meta">
+          <p id="resultCount" aria-live="polite">Loading opportunities…</p>
+          <button class="text-button" id="reset" hidden>Clear filters</button>
+          <label class="sort-label">Sort by
+            <select aria-label="Sort opportunities" id="sort">
+              <option value="rank">Featured</option><option value="title">Role A–Z</option><option value="organisation">Organisation A–Z</option>
+            </select>
+          </label>
+        </div>
+        <div id="cards" class="grid"></div>
+        <button id="more" class="outline wider" hidden>Show more <i data-icon="down"></i></button>
+      </div>
+    </section>
+
+    <section id="saved" class="subpage" hidden aria-labelledby="savedHeading">
+      <div class="page-heading">
+        <div><h1 id="savedHeading">Saved opportunities</h1><p>Your shortlist on this device. Removing a bookmark keeps your application history.</p></div>
+        <button class="outline" data-action="backup"><i data-icon="download"></i>Backup &amp; restore</button>
+      </div>
+      <div id="shortlist" class="grid"></div>
+    </section>
+
+    <section id="tracker" class="subpage" hidden aria-labelledby="trackerHeading">
+      <div class="page-heading">
+        <div><h1 id="trackerHeading">My applications</h1><p>Track projects you find here or add a role from another website.</p></div>
+        <div class="actions">
+          <button class="outline" data-action="backup"><i data-icon="download"></i>Backup &amp; restore</button>
+          <button class="primary" id="add"><i data-icon="plus"></i>Add application</button>
+        </div>
+      </div>
+      <div class="tracker-bar">
+        <label class="searchbox small"><i data-icon="search"></i><input type="search" id="appQuery" aria-label="Search applications" placeholder="Search applications" maxlength="150"></label>
+        <select id="appStatus" aria-label="Filter applications by status"></select>
+      </div>
+      <div id="records"></div>
+      <p class="device-note"><i data-icon="lock"></i>Your tracker lives in this browser. Back up before clearing browser data or switching devices.</p>
+    </section>
+
+    <section id="learn" class="subpage" hidden aria-labelledby="learnHeading">
+      <div class="page-heading"><div><h1 id="learnHeading">Student resources</h1><p>Prepare a short introduction, polish your CV and write to a team.</p></div></div>
+      <div class="grid tools">
+        <article><div class="symbol violet"><i data-icon="mic"></i></div><h2>Practise your English</h2><p>Introduce yourself in 60 seconds. Describe a project, what you did and one result.</p>
+          <div class="resource-actions"><button id="timer" class="outline">Start practice</button><output id="clock" aria-label="Time remaining">1:00</output></div>
+          <a class="plain" target="_blank" rel="noopener noreferrer" href="https://learnenglish.britishcouncil.org/skills/speaking">British Council speaking lessons</a>
+        </article>
+        <article><div class="symbol orange"><i data-icon="file"></i></div><h2>Build a project CV</h2><p>Show what you made. Put one relevant project near the top and describe your contribution.</p>
+          <ul><li>Education and contact details</li><li>Relevant tools and skills</li><li>Project link and results</li><li>Work or volunteering experience</li></ul>
+          <a class="plain" href="https://www.overleaf.com/latex/templates/tagged/cv" target="_blank" rel="noopener noreferrer">Browse CV templates</a>
+        </article>
+        <article><div class="symbol mint"><i data-icon="mail"></i></div><h2>Contact a team</h2><p>Turn your skills and one example of your work into a short volunteering enquiry.</p>
+          <button class="outline" id="compose"><i data-icon="pencil"></i>Draft an email</button>
+        </article>
+      </div>
+      <h2 class="minor-title">More places to look</h2>
+      <div class="link-list">
+        <a href="https://app.unv.org/" target="_blank" rel="noopener noreferrer">United Nations Volunteers</a>
+        <a href="https://www.catchafire.org/volunteer/" target="_blank" rel="noopener noreferrer">Catchafire</a>
+        <a href="https://github.com/topics/good-first-issue" target="_blank" rel="noopener noreferrer">GitHub starter issues</a>
+        <a href="https://www.hotosm.org/en/volunteer-opportunities/" target="_blank" rel="noopener noreferrer">Humanitarian OpenStreetMap</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-row">
+      <div><strong>GlobalSkill Bridge</strong><p>Independent student initiative · Free to use</p></div>
+      <div><button class="text-button" data-action="about">How it works</button><button class="text-button" data-action="backup">Manage my data</button></div>
+    </div>
+  </footer>
+  <dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <input type="file" id="backupFile" accept=".json,application/json" hidden>
+</body>
+</html>
