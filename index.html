@@ -10,7 +10,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg?v=2">
   <link rel="preload" href="assets/sans-700.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/students.webp" as="image">
-  <link rel="stylesheet" href="style.css?v=green-hero-1">
+  <link rel="stylesheet" href="style.css?v=footer-1">
   <script type="module" src="app.js?v=unv-2"></script>
 </head>
 <body>
@@ -121,10 +121,23 @@
     </section>
   </main>
 
-  <footer>
-    <div class="wrap foot-row">
-      <div><strong>Free Pak Volunteer</strong><p>Independent student initiative · Free to use</p></div>
-      <div><button class="text-button" data-action="about">How it works</button><button class="text-button" data-action="backup">Manage my data</button></div>
+    <footer class="site-footer">
+    <div class="wrap footer-main">
+      <a class="footer-brand" href="#explore"><img src="assets/mark.svg" width="38" height="38" alt="">Free Pak Volunteer</a>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#explore">Explore opportunities</a>
+        <a href="#learn">Student resources</a>
+        <a href="#tracker">My applications</a>
+        <a href="https://www.unv.org/become-online-volunteer" target="_blank" rel="noopener noreferrer">Become a UN Volunteer ↗</a>
+        <a href="https://www.unv.org/engage-un-volunteer" target="_blank" rel="noopener noreferrer">UNV for organizations ↗</a>
+        <a href="https://www.unv.org/" target="_blank" rel="noopener noreferrer">UNV Website ↗</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <div class="wrap footer-legal">
+        <span>© 2026 Free Pak Volunteer</span>
+        <div><button data-action="about">How it works</button><button data-action="backup">Manage my data</button><a href="https://www.unv.org/privacy-policy" target="_blank" rel="noopener noreferrer">UNV Privacy Policy ↗</a></div>
+      </div>
     </div>
   </footer>
   <dialog id="modal" aria-labelledby="dialogTitle"></dialog>
