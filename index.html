@@ -10,8 +10,8 @@
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg?v=2">
   <link rel="preload" href="assets/sans-700.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/students.webp" as="image">
-  <link rel="stylesheet" href="style.css?v=logos">
-  <script type="module" src="app.js?v=local-logos-1"></script>
+  <link rel="stylesheet" href="style.css?v=unv-2">
+  <script type="module" src="app.js?v=unv-2"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -32,25 +32,29 @@
     <div id="storageWarning" class="warning" role="status" hidden></div>
     <section id="explore" aria-labelledby="heroHeading">
       <div class="hero">
-        <div class="hero-copy">
-          <h1 id="heroHeading">Go global.<br><span>Start from <span class="swash">home.<svg viewBox="0 0 190 15" aria-hidden="true" preserveAspectRatio="none"><path d="M3 11Q89 -6 185 9Q189 10 184 12C115 6 67 7 5 15Q0 15 3 11" fill="#f1b332"/></svg></span></span></h1>
-          <p>Find remote volunteer opportunities for Pakistani students.</p>
-          <form id="searchForm" class="searchbox" role="search">
-            <i data-icon="search"></i>
-            <input id="query" aria-label="Search opportunities" type="search" autocomplete="off" maxlength="150" placeholder="Search by role, skill or organisation">
-            <button type="submit" class="primary">Search</button>
-          </form>
-        </div>
-        <img class="hero-img" src="assets/students.webp" fetchpriority="high" width="1536" height="1024" alt="">
+        <h1 id="heroHeading">Explore volunteer opportunities</h1>
+        <form id="searchForm" class="searchbox" role="search">
+          <input id="query" aria-label="Search opportunities" type="search" autocomplete="off" maxlength="150" placeholder="Enter title keywords">
+          <button type="submit" class="primary">Search</button>
+        </form>
       </div>
       <div id="results">
+        <aside class="filter-panel" aria-label="Filters">
+          <div class="filter-heading"><h2>Filters</h2><button class="text-button" id="sidebarReset">Reset</button></div>
+          <label class="field">Assignment modality<select id="modality"><option>Online</option></select></label>
+          <label class="field">Area of expertise<select id="areaSelect"><option value="All">All areas</option></select></label>
+          <label class="field">Host entity<select id="hostSelect"><option value="">All organizations</option></select></label>
+          <button class="primary" id="applySidebar">Apply filters</button>
+          <button class="outline" id="filters">More filters<span id="filterCount" hidden></span></button>
+          
+        </aside>
         <div class="section-head">
           <h2>Explore opportunities</h2>
-          <button class="outline" id="filters" hidden><i data-icon="sliders"></i>Filters<span id="filterCount" hidden></span></button>
+          
         </div>
         <div id="areas" class="chip-scroll" role="group" aria-label="Filter by field" hidden></div>
         <div class="listing-meta">
-          <p id="resultCount" class="sr-only" aria-live="polite">Loading opportunities…</p>
+          <p id="resultCount" aria-live="polite">Loading opportunities…</p>
           <button class="text-button" id="reset" hidden>Clear search</button>
           <label class="sort-label">Sort by
             <select aria-label="Sort opportunities" id="sort">
